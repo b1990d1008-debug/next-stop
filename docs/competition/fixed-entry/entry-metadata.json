@@ -1,0 +1,19 @@
+{
+  "entry_url": "https://next-stop-travel-entry.eloquentporcupine16.chatgpt.site",
+  "site_project_id": "appgprj_6afd17da288c8191b8203a5ab6914697",
+  "site_version": "appgprj_6afd17da288c8191b8203a5ab6914697~appgver_f1e5ea2e27a0819195c0059231077197",
+  "source_commit": "1c7b8402988929576dedf99d5622118a8eea6ea9",
+  "deployment_id": "appgdep_6afd18613f088191bd6b49626732cd65",
+  "qr_error_correction": "H",
+  "qr_version": 7,
+  "png_pixels": [
+    1272,
+    1272
+  ],
+  "checked_on": "2026-11-18",
+  "current_destination_is_temporary": true,
+  "qr_independent_decode": "Apple Vision: exact URL match",
+  "browser_check": "Chrome normal and incognito: entry and button destination verified",
+  "phone_check": "failed: user reports mainland network cannot load the entry page",
+  "print_ready": false
+}

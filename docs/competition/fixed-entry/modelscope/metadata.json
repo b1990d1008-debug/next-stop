@@ -1,0 +1,10 @@
+{
+  "entry_url": "https://b1990d-next-stop.ms.show/",
+  "studio_url": "https://modelscope.cn/studios/b1990d/next-stop",
+  "error_correction": "H",
+  "border": 4,
+  "phone_acceptance": "pending",
+  "print_ready": false,
+  "independent_decode": "Apple Vision: exact URL match",
+  "http_checks": "8 passed; anonymous browser User-Agent; no real model call"
+}

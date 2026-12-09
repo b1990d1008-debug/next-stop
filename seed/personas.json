@@ -1,0 +1,18 @@
+[
+  {"id": "students", "emoji": "🎓", "title": "学生党周末", "subtitle": "桌游、密室、KTV，人均别太贵", "people": 4, "start_time": "14:00", "budget": 200,
+   "who": "几个同学周末一起玩", "plan": "先找一家评分高的桌游或密室玩两三个小时，再吃一顿实惠的晚饭，最后去 KTV 唱歌"},
+  {"id": "couple", "emoji": "💑", "title": "情侣约会", "subtitle": "看展、咖啡、有氛围的晚餐", "people": 2, "start_time": "14:00", "budget": 400,
+   "who": "情侣约会", "plan": "下午看一个展或者逛一条适合拍照的街，喝杯咖啡，晚上吃一顿环境好的晚餐，饭后散散步看夜景"},
+  {"id": "kids", "emoji": "🧒", "title": "带娃半日", "subtitle": "亲子乐园、博物馆，少走路", "people": 3, "start_time": "10:00", "budget": 250,
+   "who": "一家三口带一个小朋友", "plan": "上午去亲子乐园或者适合孩子的博物馆，中午吃一顿孩子也能吃的饭，少走路，下午四点前结束"},
+  {"id": "parents", "emoji": "👵", "title": "带爸妈逛逛", "subtitle": "公园、老街、清淡的饭", "people": 3, "start_time": "10:00", "budget": 200,
+   "who": "带爸妈出门走走", "plan": "去公园或者老街慢慢逛，中午吃清淡一点的本帮菜，下午找个茶馆坐坐，少走路、多休息"},
+  {"id": "team", "emoji": "💼", "title": "同事团建", "subtitle": "轰趴、保龄球、聚餐", "people": 8, "start_time": "15:00", "budget": 300,
+   "who": "同事团建", "plan": "下午找一家轰趴馆、保龄球馆或者密室一起玩，晚上找一家评分高的餐厅聚餐"},
+  {"id": "visitor", "emoji": "🧳", "title": "朋友来上海", "subtitle": "第一次来，经典的都走一遍", "people": 2, "start_time": "13:00", "budget": 300,
+   "who": "带第一次来上海的朋友", "plan": "逛南京路步行街和豫园，吃一顿地道的本帮菜，晚上到外滩看夜景"},
+  {"id": "solo", "emoji": "🚶", "title": "一个人放空", "subtitle": "书店、咖啡、展览，不赶时间", "people": 1, "start_time": "14:00", "budget": 150,
+   "who": "一个人", "plan": "逛一家书店或者看一个展，找一家安静的咖啡店坐一会儿，傍晚去江边或者公园散步，不赶时间"},
+  {"id": "friends", "emoji": "🎉", "title": "朋友小聚", "subtitle": "逛街、下午茶、晚上听现场", "people": 3, "start_time": "15:00", "budget": 300,
+   "who": "几个好朋友聚一聚", "plan": "下午逛街拍照、喝个下午茶，晚上吃饭，饭后去 Livehouse 或者小酒馆坐坐"}
+]

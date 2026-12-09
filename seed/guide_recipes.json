@@ -1,0 +1,91 @@
+[
+  {
+    "id": "ge-wukang-citywalk", "title": "梧桐区 citywalk：武康大楼到安福路",
+    "tagline": "老洋房、梧桐树、街角咖啡，走走停停一下午", "tags": ["citywalk", "拍照", "咖啡"],
+    "start_point": "武康大楼", "start_time": "14:00", "transport": "walking",
+    "stops": [
+      {"name": "武康大楼", "expect": "武康大楼", "stay_min": 20, "note": "像一艘船的老大楼，街对面的转角是经典机位"},
+      {"name": "武康庭", "expect": "武康庭", "stay_min": 30, "note": "藏在武康路里的小院子，逛逛里面的小店"},
+      {"search": "咖啡", "near": "安福路", "stay_min": 45, "note": "走累了坐一会儿"},
+      {"name": "上海话剧艺术中心", "expect": "话剧艺术中心", "stay_min": 20, "note": "安福路的地标，门口常有好看的海报墙"},
+      {"search": "本帮菜", "near": "安福路", "stay_min": 75, "note": "晚饭"}
+    ]
+  },
+  {
+    "id": "ge-bund-night", "title": "外滩夜景经典线",
+    "tagline": "第一次来上海必走：步行街、本帮菜、亮灯的外滩", "tags": ["夜景", "美食", "拍照"],
+    "start_point": "南京东路地铁站", "start_time": "16:30", "transport": "walking",
+    "stops": [
+      {"name": "南京路步行街", "expect": "南京路步行街", "stay_min": 40, "note": "从西往东走，一路走到外滩"},
+      {"search": "本帮菜", "near": "外滩", "stay_min": 75, "note": "先吃饭，等天黑"},
+      {"name": "外滩", "expect": "外滩", "stay_min": 50, "note": "天黑以后两岸的灯都亮了，最好看"},
+      {"name": "外白渡桥", "expect": "外白渡桥", "stay_min": 20, "note": "站在桥上回头拍陆家嘴"}
+    ]
+  },
+  {
+    "id": "ge-westbund-art", "title": "西岸看展一下午",
+    "tagline": "两个美术馆加一段江边日落", "tags": ["看展", "咖啡", "约会"],
+    "start_point": "龙美术馆(西岸馆)", "start_time": "13:30", "transport": "auto",
+    "stops": [
+      {"name": "龙美术馆(西岸馆)", "expect": "龙美术馆", "stay_min": 90, "note": "清水混凝土的大拱顶本身就值得看"},
+      {"search": "咖啡", "near": "西岸美术馆", "stay_min": 40, "note": "两个展之间歇一下"},
+      {"name": "西岸美术馆", "expect": "西岸美术馆", "stay_min": 80, "note": "看完从露台出去就是江边"},
+      {"name": "徐汇滨江", "expect": "滨江", "stay_min": 40, "note": "沿江走一段，等日落"}
+    ]
+  },
+  {
+    "id": "ge-oldtown-snack", "title": "老城厢小吃线",
+    "tagline": "逛园子、拜城隍、吃小吃，最后走到外滩", "tags": ["美食", "citywalk", "拍照"],
+    "start_point": "豫园", "start_time": "10:30", "transport": "walking",
+    "stops": [
+      {"name": "豫园", "expect": "豫园", "stay_min": 70, "note": "江南园林，上午人少一些"},
+      {"name": "上海城隍庙", "expect": "城隍庙", "stay_min": 30, "note": "就在豫园旁边"},
+      {"search": "小吃", "near": "上海城隍庙", "stay_min": 50, "note": "午饭就吃小吃"},
+      {"name": "外滩", "expect": "外滩", "stay_min": 40, "note": "吃饱了散步过去"}
+    ]
+  },
+  {
+    "id": "ge-suzhou-creek", "title": "苏州河艺术线",
+    "tagline": "旧厂房里的画廊，河边的历史", "tags": ["看展", "小众", "咖啡"],
+    "start_point": "四行仓库抗战纪念馆", "start_time": "13:30", "transport": "auto",
+    "stops": [
+      {"name": "四行仓库抗战纪念馆", "expect": "四行仓库", "stay_min": 50, "note": "西墙上的弹孔还在"},
+      {"name": "M50创意园", "expect": "M50", "stay_min": 80, "note": "老纺织厂改的艺术区，画廊可以一家家逛"},
+      {"search": "咖啡", "near": "M50创意园", "radius_m": 1500, "stay_min": 40, "note": "逛累了歇脚"},
+      {"search": "本帮菜", "near": "M50创意园", "radius_m": 2500, "stay_min": 75, "note": "晚饭"}
+    ]
+  },
+  {
+    "id": "ge-techweek-evening", "title": "科技周顺路玩：会展中心到蟠龙新天地",
+    "tagline": "逛完展不想跑远？附近就能吃好逛好", "tags": ["科技", "美食", "夜景"],
+    "start_point": "国家会展中心", "start_time": "15:00", "transport": "auto",
+    "stops": [
+      {"name": "虹桥新天地", "expect": "虹桥新天地", "stay_min": 60, "note": "离会展中心不远，先歇歇脚"},
+      {"search": "咖啡", "near": "虹桥新天地", "stay_min": 40, "note": "坐下来回回消息"},
+      {"name": "蟠龙新天地", "expect": "蟠龙新天地", "stay_min": 90, "note": "古镇改造的街区，傍晚亮灯很好看"},
+      {"search": "本帮菜", "near": "蟠龙新天地", "radius_m": 1500, "stay_min": 75, "note": "晚饭"}
+    ]
+  },
+  {
+    "id": "ge-lujiazui-sky", "title": "陆家嘴云端线",
+    "tagline": "上高楼、看展、在江边等对岸亮灯", "tags": ["拍照", "看展", "夜景"],
+    "start_point": "陆家嘴地铁站", "start_time": "14:00", "transport": "walking",
+    "stops": [
+      {"name": "上海中心大厦", "expect": "上海中心", "stay_min": 80, "note": "上观光厅看全城，建议提前买票"},
+      {"name": "浦东美术馆", "expect": "浦东美术馆", "stay_min": 80, "note": "馆里有一面正对外滩的大玻璃"},
+      {"name": "滨江大道", "expect": "滨江大道", "stay_min": 40, "note": "对岸就是外滩的老建筑"},
+      {"search": "本帮菜", "near": "陆家嘴", "stay_min": 75, "note": "晚饭"}
+    ]
+  },
+  {
+    "id": "ge-jingan-yuyuan-road", "title": "静安寺到愚园路文艺线",
+    "tagline": "闹市里的古寺、小马路上的咖啡和老建筑", "tags": ["咖啡", "拍照", "约会"],
+    "start_point": "静安寺", "start_time": "14:00", "transport": "auto",
+    "stops": [
+      {"name": "静安寺", "expect": "静安寺", "stay_min": 30, "note": "金顶和周围的高楼同框"},
+      {"search": "咖啡", "near": "愚园路", "stay_min": 45, "note": "愚园路上挑一家坐坐"},
+      {"name": "上生·新所", "expect": "上生", "stay_min": 50, "note": "老建筑群，泳池边是经典机位"},
+      {"search": "本帮菜", "near": "静安寺", "stay_min": 75, "note": "回到静安寺附近吃晚饭"}
+    ]
+  }
+]

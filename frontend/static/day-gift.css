@@ -1,0 +1,18 @@
+.day-gift-dialog{box-sizing:border-box;width:min(900px,calc(100vw - 24px));max-height:calc(100dvh - 32px);padding:0;border:1px solid #dfc9a6;border-radius:18px;background:#fcf6eb;color:#263d40;overflow:auto;box-shadow:0 24px 80px #0006;font:400 15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.day-gift-dialog::backdrop{background:#111b2bb8;backdrop-filter:blur(5px)}
+.day-gift-dialog *{box-sizing:border-box}
+.day-gift-dialog .day-gift-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:#fcf6eb;position:sticky;top:0;z-index:1;border-bottom:1px solid #e4d6c1}
+.day-gift-dialog h2{font-family:inherit;font-size:20px;font-weight:600;line-height:1.4;margin:0;color:#263d40}
+.day-gift-dialog .day-gift-intro,.day-gift-dialog .day-gift-status,.day-gift-dialog .day-gift-help{margin:12px 20px;color:#4a605f;overflow-wrap:anywhere}
+.day-gift-dialog .day-gift-help{font-size:13px;padding-bottom:6px}
+.day-gift-dialog .day-gift-image{display:block;width:calc(100% - 40px);height:auto;margin:16px 20px;border-radius:3px;box-shadow:0 6px 24px #50381324;animation:day-gift-unfold .35s ease-out}
+.day-gift-dialog .day-gift-paging,.day-gift-dialog .day-gift-actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 20px}
+.day-gift-dialog .day-gift-primary,.day-gift-dialog .day-gift-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 17px;border:1px solid #bba681;border-radius:12px;font:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation;white-space:normal}
+.day-gift-dialog .day-gift-primary{background:#ac492f;color:#fff;border-color:#ac492f}
+.day-gift-dialog .day-gift-secondary{background:#fffaf1;color:#314e50}
+.day-gift-dialog button:disabled{opacity:.5;cursor:default}
+.day-gift-dialog [hidden]{display:none!important}
+@keyframes day-gift-unfold{from{opacity:.7;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:480px){.day-gift-dialog .day-gift-header{padding:12px}.day-gift-dialog .day-gift-image{width:calc(100% - 20px);margin:12px 10px}.day-gift-dialog .day-gift-intro,.day-gift-dialog .day-gift-status,.day-gift-dialog .day-gift-help{margin:12px}.day-gift-dialog h2{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.day-gift-dialog .day-gift-image{animation:none}.day-gift-dialog::backdrop{backdrop-filter:none}}
+@media print{.day-gift-dialog{display:none}}

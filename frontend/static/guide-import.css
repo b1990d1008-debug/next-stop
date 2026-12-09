@@ -1,0 +1,26 @@
+.guide-import-dialog { width: min(610px, calc(100vw - 24px)); max-height: calc(100dvh - 28px); padding: 0; border: 1px solid #e4e0d7; border-radius: 24px; color: #252c35; background: #fbfaf7; box-shadow: 0 24px 90px #13223440; }
+.guide-import-dialog::backdrop { background: #101d33a3; backdrop-filter: blur(5px); }
+.guide-import-panel { padding: 28px; position: relative; }
+.guide-import-dialog form { display: flex; flex-direction: column; gap: 0; padding: 0; border: 0; background: transparent; min-width: 0; }
+.guide-import-close { float: right; min-width: 52px; min-height: 44px; border: 1px solid #dcd9d0; border-radius: 999px; background: #fff9; color: #404954; }
+.guide-import-eyebrow { margin: 5px 0 15px; font-size: 12px; letter-spacing: .14em; color: #78694f; }
+.guide-import-panel h2 { clear: both; margin: 8px 0; font-size: 25px; font-family: "Songti SC", "Noto Serif CJK SC", serif; font-weight: 600; line-height: 1.4; }
+.guide-import-intro { margin: 0 0 24px; color: #606974; font-size: 14px; }
+.guide-import-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; margin: 14px 0; font-size: 13px; font-weight: 600; }
+.guide-import-field input, .guide-import-field textarea { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; min-height: 46px; padding: 11px 12px; border: 1px solid #d8d9d8; border-radius: 12px; background: #fff; color: #25303b; font: inherit; font-size: 16px; line-height: 1.55; font-weight: 400; -webkit-appearance: none; appearance: none; }
+.guide-import-field textarea { flex: none; height: auto; min-height: 112px; max-height: none; resize: vertical; }
+.guide-import-field input:focus, .guide-import-field textarea:focus { outline: 2px solid #718c9f; outline-offset: 2px; }
+.guide-import-note { font-size: 12px; line-height: 1.8; color: #66717a; margin: 12px 0; }
+.guide-import-primary { min-height: 48px; width: 100%; padding: 11px 16px; border: none; border-radius: 13px; background: #18364c; color: #fff; font-weight: 600; }
+.guide-import-primary:hover { background: #264b63; }
+.guide-import-primary:disabled { opacity: .55; cursor: wait; }
+.guide-import-back { min-height: 44px; padding: 0; border: none; background: none; color: #365c73; font-size: 13px; }
+.guide-import-source { overflow-wrap: anywhere; font-size: 12px; padding: 12px; background: #f0eee7; border-radius: 10px; }
+.guide-import-source a { color: #285675; }
+.guide-import-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.guide-import-check { display: flex; gap: 10px; align-items: center; min-height: 44px; font-size: 13px; cursor: pointer; }
+.guide-import-check input { width: 19px; height: 19px; flex-shrink: 0; accent-color: #18364c; }
+.guide-import-error { color: #9d3c23; font-size: 13px; margin: 12px 0 0; white-space: pre-line; }
+.guide-import-error:empty { display: none; }
+[data-guide-import] { min-height: 44px; }
+@media (max-width: 680px) { .guide-import-dialog { width: 100vw; max-width: 100vw; max-height: 92dvh; margin: auto 0 0 0; border-radius: 20px 20px 0 0; } .guide-import-panel { padding: 18px 16px calc(18px + env(safe-area-inset-bottom, 0px)); } .guide-import-panel h2 { font-size: 21px; } .guide-import-grid { grid-template-columns: 1fr; gap: 0; } }

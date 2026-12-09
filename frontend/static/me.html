@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>我的足迹</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/static/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/static/brand/mark.svg">
+<link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/me.css">
+<link rel="stylesheet" href="/static/day-gift.css">
+<script src="/static/safe-storage.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>我的足迹</h1>
+  <div>
+    <button type="button" class="pill" id="lang-toggle" title="切换中英文 / Switch Language">EN</button>
+    <a class="pill" href="/">← 回去规划</a>
+  </div>
+</header>
+<div id="sample-banner" hidden>
+  <span>这是示例，不是你的记录</span>
+  <button type="button" class="pill" id="leave-sample">收起示例</button>
+</div>
+<main>
+  <p class="error" id="load-error" role="alert"></p>
+  <section id="numbers" hidden>
+    <div class="nums" id="nums"></div>
+    <p id="icons"></p>
+    <p class="soft" id="totals"></p>
+  </section>
+  <section id="map-box" hidden>
+    <div id="flymap"></div>
+    <p class="soft" id="map-fail" hidden>地图没加载出来，不影响下面的记录</p>
+  </section>
+  <section class="card" id="empty" hidden>
+    <h2>还没有足迹</h2>
+    <p class="soft">走完一次行程，回到行程页点「✅ 去过了，记进足迹」，这里就会长出你的足迹地图。</p>
+    <button type="button" class="pill" id="show-sample">看看示例足迹</button>
+    <p class="error" id="sample-error" role="alert"></p>
+  </section>
+  <section class="card" id="pending" hidden></section>
+  <section id="timeline"></section>
+  <section id="export" hidden>
+    <button type="button" class="pill" id="export-poster">🖼️ 导出足迹海报</button>
+    <button type="button" class="pill" id="print-page">🖨️ 打印 / 存成 PDF</button>
+    <p class="error" id="export-error" role="alert"></p>
+  </section>
+</main>
+<div id="poster-layer" hidden>
+  <img id="poster-image" alt="足迹海报">
+  <p class="soft">手机上长按图片保存</p>
+  <div class="poster-actions">
+    <a class="pill" id="poster-download" download="我的足迹.png">下载图片</a>
+    <button type="button" class="pill" id="poster-close">关闭</button>
+  </div>
+</div>
+<script src="/static/i18n.js"></script>
+<script src="/static/flymap.js"></script>
+<script src="/static/poster.js"></script>
+<script src="/static/day-gift.js"></script>
+<script src="/static/me.js"></script>
+</body>
+</html>

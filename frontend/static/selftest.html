@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自测</title>
+<style>
+  body { margin: 0; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1a1a2e; line-height: 1.6; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  li { margin: 6px 0; }
+  .pass { color: #12a150; }
+  .fail { color: #c2410c; font-weight: 600; }
+  code { background: #f6f6f8; padding: 1px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>自测</h1>
+<p>不依赖地图和网络：只检查网页里自己算的东西。</p>
+<p id="summary"></p>
+<ul id="results"></ul>
+<script src="/static/coord.js"></script>
+<script>
+// 手机给的 GPS 坐标换算成高德坐标。期望值是高德官方换算接口的结果：
+// 公式和它相差不到 1 米（实测上海 0.00、北京 0.13、广州 0.34、成都 0.68 米），找"附近 1 公里"足够准了。
+(() => {
+  const cases = [
+    ["上海 · 国家会展中心附近", [121.2977, 31.1876], [121.302174, 31.185598]],
+    ["成都 · 春熙路附近", [104.0787, 30.6570], [104.081233, 30.654597]],
+    ["东京（中国大陆以外，原样不变）", [139.7967, 35.7148], [139.7967, 35.7148]],
+  ];
+  const fixed = pair => pair.map(n => n.toFixed(6)).join(", ");
+  // 两个点之间隔多少米
+  const meters = (a, b) => {
+    const rad = Math.PI / 180, dLat = (b[1] - a[1]) * rad, dLng = (b[0] - a[0]) * rad;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLng / 2) ** 2;
+    return 2 * 6371000 * Math.asin(Math.sqrt(h));
+  };
+  let passed = 0;
+  for (const [name, input, expected] of cases) {
+    const got = TGCoord.wgsToGcj(input[0], input[1]);
+    const off = meters(got, expected);
+    const ok = TGCoord.outOfChina(input[0], input[1]) ? off === 0 : off < 1;
+    passed += ok;
+    const item = document.createElement("li");
+    item.className = ok ? "pass" : "fail";
+    item.textContent = `${ok ? "通过" : "不对"}：${name}　${input.join(", ")} → ${fixed(got)}（和高德官方的 ${fixed(expected)} 相差 ${off.toFixed(2)} 米）`;
+    document.getElementById("results").appendChild(item);
+  }
+  const summary = document.getElementById("summary");
+  summary.className = passed === cases.length ? "pass" : "fail";
+  summary.textContent = passed === cases.length ? `全部通过（${passed} / ${cases.length}）` : `有 ${cases.length - passed} 条不对（${passed} / ${cases.length}）`;
+})();
+</script>
+</body>
+</html>

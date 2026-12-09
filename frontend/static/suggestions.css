@@ -1,0 +1,25 @@
+.suggestion-dialog{box-sizing:border-box;width:min(560px,calc(100vw - 28px));max-height:calc(100dvh - 28px);padding:28px;border:1px solid #d9dfd1;border-radius:22px;background:#faf8f1;color:#28483e;overflow:auto;box-shadow:0 24px 80px #193d3b44;font:400 15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.suggestion-dialog::backdrop{background:#173b3888;backdrop-filter:blur(3px)}
+.suggestion-dialog *{box-sizing:border-box}
+.suggestion-dialog h2{font-family:"Songti SC",serif;font-size:28px;letter-spacing:2px;margin:0 0 8px}
+.suggestion-dialog p{margin:8px 0}
+.suggestion-dialog .suggestion-intro{color:#5a7064;font-size:14px;margin-bottom:22px}
+.suggestion-dialog .suggestion-form{display:grid;gap:14px}
+.suggestion-dialog .suggestion-field{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600}
+.suggestion-dialog select,.suggestion-dialog textarea{width:100%;padding:11px 12px;border:1px solid #cbd5c6;border-radius:11px;background:#fffefa;color:#28483e;font:inherit;font-size:16px;line-height:1.6;min-width:0}
+.suggestion-dialog select{min-height:46px;font:inherit}
+.suggestion-dialog textarea{font:400 16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;resize:vertical;min-height:170px;max-height:45dvh}
+.suggestion-dialog select:focus-visible,.suggestion-dialog textarea:focus-visible,.suggestion-dialog button:focus-visible{outline:3px solid #a5c9b7;outline-offset:3px}
+.suggestion-dialog .suggestion-counter{font-size:12px;text-align:right;color:#738477;margin-top:-8px}
+.suggestion-dialog .suggestion-counter[data-over="true"]{color:#a94b31}
+.suggestion-dialog .suggestion-status{min-height:24px;font-size:14px;overflow-wrap:anywhere;margin:0;color:#546d5f}
+.suggestion-dialog .suggestion-status[data-state="error"]{color:#a94b31}
+.suggestion-dialog .suggestion-status[data-state="success"]{color:#267052;background:#e9f1e5;padding:10px 12px;border-radius:10px}
+.suggestion-dialog .suggestion-note{font-size:12px;color:#738477;margin:0}
+.suggestion-dialog .suggestion-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:4px}
+.suggestion-dialog button{border:1px solid #c4d0c1;border-radius:11px;min-height:46px;padding:10px 20px;font:inherit;cursor:pointer;touch-action:manipulation}
+.suggestion-dialog .suggestion-secondary{background:#fffefa;color:#47604e}
+.suggestion-dialog .suggestion-primary{background:#285f4e;border-color:#285f4e;color:#fff}
+.suggestion-dialog button:disabled,.suggestion-dialog textarea:disabled,.suggestion-dialog select:disabled{opacity:.65;cursor:default}
+@media(max-width:600px){.suggestion-dialog{padding:22px 18px;width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}.suggestion-dialog .suggestion-actions button{flex:1}.suggestion-dialog textarea{min-height:145px}.suggestion-dialog h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.suggestion-dialog::backdrop{backdrop-filter:none}}

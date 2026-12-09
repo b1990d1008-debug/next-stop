@@ -1,0 +1,101 @@
+/* 足迹页整页深色：地图是主角，文字和卡片都压暗。不沿用主页面的浅色样式。 */
+:root {
+  --bg: #0b1026;
+  --ink: #ffffff;
+  --soft: #9fb3e8;
+  --card: rgba(255, 255, 255, 0.06);
+  --line: rgba(255, 255, 255, 0.10);
+  --warn: #ffb4a8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink); font-size: 15px; line-height: 1.55;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+[hidden] { display: none !important; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+h2, h3, p { margin: 0; }
+.soft { color: var(--soft); }
+.error { color: var(--warn); font-size: 13px; }
+.error:empty { display: none; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 920px; margin: 0 auto; padding: 18px 20px 10px; }
+.top h1 { margin: 0; font-size: 22px; }
+/* 半透明白边的小胶囊：这一页所有的按钮和链接按钮都长这样 */
+.pill { display: inline-block; padding: 5px 14px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; background: none; color: var(--ink); font-size: 13px; text-decoration: none; white-space: nowrap; }
+.pill:hover:not(:disabled) { border-color: #fff; background: rgba(255, 255, 255, 0.08); }
+.pill:disabled { opacity: .55; cursor: default; }
+main { display: flex; flex-direction: column; gap: 16px; max-width: 920px; min-width: 0; margin: 0 auto; padding: 0 20px 48px; }
+#sample-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; margin-bottom: 14px; padding: 8px 16px; background: #ffd166; color: #3a2a00; font-weight: 600; text-align: center; }
+#sample-banner .pill { border-color: rgba(58, 42, 0, 0.45); color: #3a2a00; font-weight: 400; }
+
+/* 四个数字 */
+.nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.num { min-width: 0; padding: 14px 6px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); text-align: center; }
+.num b { display: block; font-size: 30px; line-height: 1.2; overflow-wrap: anywhere; }
+.num span { color: var(--soft); font-size: 13px; }
+#icons { margin: 12px 0 2px; font-size: 16px; overflow-wrap: anywhere; }
+#totals { font-size: 13px; }
+
+/* 飞线地图 */
+/* z-index: 0 让地图自成一层，高德的图标和版权字不会浮到海报浮层上面 */
+#map-box { position: relative; z-index: 0; height: 56vh; min-height: 320px; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #0d1330; }
+#flymap { position: absolute; inset: 0; }
+/* 盖在地图上面：地图还在慢慢加载时不露出半截画面 */
+#map-fail { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; background: #0d1330; text-align: center; }
+
+.card { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+#empty { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+#empty h2, #pending h2 { font-size: 18px; }
+#pending { display: flex; flex-direction: column; gap: 10px; }
+.pending-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.pending-row > span { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+
+/* 时间线：每次出行一张卡片，--c 是这次出行在地图上的颜色 */
+#timeline { display: flex; flex-direction: column; gap: 12px; }
+.trip { display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.trip.focused { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+.trip-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 13px; color: var(--soft); }
+.trip-dot { flex-shrink: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
+.hearts { margin-left: auto; white-space: nowrap; }
+.heart { padding: 0 2px; border: 0; background: none; color: var(--soft); font-size: 20px; line-height: 1; }
+.heart.on { color: #ff8fab; }
+.trip h3 { font-size: 17px; overflow-wrap: anywhere; }
+.trip-stops { overflow-wrap: anywhere; }
+.trip-facts { font-size: 13px; }
+.note-text { max-width: 100%; padding: 0; border: 0; background: none; color: var(--ink); text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.note-text.empty { color: rgba(159, 179, 232, 0.6); }
+.trip-note input { width: 100%; padding: 7px 10px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 10px; background: rgba(255, 255, 255, 0.08); color: var(--ink); outline: none; }
+.trip-note input:focus { border-color: #fff; }
+.trip-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.trip-table { display: flex; flex-direction: column; gap: 4px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 14px; overflow-wrap: anywhere; }
+.trip-table small { display: block; padding-left: 8px; color: var(--soft); font-size: 12.5px; }
+
+#export { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+#export .error { flex-basis: 100%; }
+/* 海报浮层：盖住整页，图的高度不超过屏幕的 80% */
+#poster-layer { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; background: rgba(5, 8, 24, 0.94); }
+#poster-image { max-width: 100%; max-height: 80vh; border-radius: 12px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
+.poster-actions { display: flex; gap: 12px; }
+
+@media (max-width: 600px) {
+  .top { padding: 14px 12px 8px; }
+  main { padding: 0 12px 36px; }
+  .nums { gap: 6px; }
+  .num { padding: 10px 2px; }
+  .num b { font-size: 22px; }
+  .num span { font-size: 12px; }
+}
+
+/* 打印 / 存成 PDF：白底黑字省墨，只留数字和每次出行的记录 */
+@media print {
+  body { background: #fff; color: #000; }
+  .soft, .trip-head, .num span, .trip-table small { color: #444; }
+  #map-box, #pending, #export, #poster-layer, #sample-banner .pill, .top a, .pill, .note-text.empty { display: none !important; }
+  #sample-banner { background: none; color: #000; }
+  .num, .card { border: 0; border-bottom: 1px solid #bbb; border-radius: 0; background: none; box-shadow: none; break-inside: avoid; }
+  .trip-dot { background: #000; box-shadow: none; }
+  .heart, .heart.on, .note-text { color: #000; }
+}

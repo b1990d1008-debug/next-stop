@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>现场大屏</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/static/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/static/brand/mark.svg">
+<link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
+<style>
+  /* 给展位的大屏幕用：深色底、字要大。尺寸都跟着屏幕高度走（vh），1920×1080 正好一屏，不出滚动条。 */
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; overflow: hidden; }
+  body {
+    display: grid; grid-template-columns: 38% minmax(0, 1fr);
+    background: radial-gradient(120vh 90vh at 18% 30%, #1d2a5c 0%, #0b1026 70%); color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .left { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.6vh; min-width: 0; padding: 4vh 3vw; text-align: center; }
+  .brand { color: #9fb3e8; font-size: 3vh; letter-spacing: .3em; }
+  .qr { width: min(48vh, 30vw); aspect-ratio: 1; padding: 2vh; border-radius: 3vh; background: #fff; box-shadow: 0 2vh 8vh rgba(0, 0, 0, .45); }
+  .qr img { display: block; width: 100%; height: 100%; }
+  h1 { margin: 0; font-size: 5.6vh; line-height: 1.25; }
+  .sub { margin: 0; color: #ffd166; font-size: 3.2vh; }
+  .right { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 3.4vh; min-width: 0; min-height: 0; padding: 6vh 4vw 6vh 1vw; }
+  .nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6vw; }
+  .num { min-width: 0; padding: 3vh 1.6vw; border: 1px solid rgba(255, 255, 255, .10); border-radius: 2.6vh; background: rgba(255, 255, 255, .06); }
+  .num span { display: block; color: #9fb3e8; font-size: 2.8vh; }
+  .num b { display: block; margin: .6vh 0; font-size: 11vh; line-height: 1; font-variant-numeric: tabular-nums; }
+  .feed { display: flex; flex-direction: column; gap: 1.4vh; min-height: 0; overflow: hidden; }
+  .card { flex-shrink: 0; padding: 1.8vh 1.6vw; border: 1px solid rgba(255, 255, 255, .10); border-radius: 2.2vh; background: rgba(255, 255, 255, .06); }
+  .card.new { animation: slide-in .7s ease-out; }
+  @keyframes slide-in { from { opacity: 0; transform: translateY(-4vh); } }
+  .line { display: flex; align-items: baseline; gap: 1.2vw; min-width: 0; font-size: 3vh; font-weight: 600; }
+  .line .who { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .line .depth { flex-shrink: 0; color: #ffd166; font-size: 2.4vh; font-weight: 400; }
+  .note { margin-top: .8vh; color: #c9d6ff; font-size: 2.5vh; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .empty { margin: auto; color: #9fb3e8; font-size: 3vh; text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .card.new { animation: none; } }
+  /* 不是横着的大屏幕（比如在手机上、或者窄窗口里先看一眼）：上下排，可以往下滚 */
+  @media (max-aspect-ratio: 5/4) {
+    html, body { height: auto; overflow: auto; }
+    body { display: block; min-height: 100vh; }
+    .left { gap: 3vw; padding: 7vw 5vw 3vw; }
+    .brand { font-size: 4vw; }
+    .qr { width: 56vw; padding: 3vw; border-radius: 4vw; }
+    h1 { font-size: 6.4vw; }
+    .sub { font-size: 4vw; }
+    .right { display: block; padding: 4vw 5vw 8vw; }
+    .nums { gap: 2.4vw; }
+    .num { padding: 3vw 2vw; border-radius: 3vw; }
+    .num span { font-size: 3.2vw; }
+    .num b { margin: 1vw 0; font-size: 11vw; }
+    .feed { gap: 2.4vw; margin-top: 4vw; overflow: visible; }
+    .card { padding: 3vw; border-radius: 3vw; }
+    .line { gap: 2vw; font-size: 4vw; }
+    .line .depth { font-size: 3.2vw; }
+    .note { margin-top: 1.4vw; font-size: 3.4vw; white-space: normal; overflow-wrap: anywhere; }
+    .empty { padding: 6vw 0; font-size: 3.8vw; }
+  }
+</style>
+</head>
+<body>
+<section class="left">
+  <div class="brand" id="brand"></div>
+  <div class="qr"><img id="qr" src="/api/qr?path=/" alt="扫码体验"></div>
+  <h1>扫码说说想去哪，下一站帮你排行程</h1>
+  <p class="sub">玩完把「最后一站」留给下一位</p>
+</section>
+<section class="right">
+  <div class="nums">
+    <div class="num"><span>今天排了</span><b id="n-itineraries">0</b><span>份行程</span></div>
+    <div class="num"><span>接力传了</span><b id="n-postcards">0</b><span>站</span></div>
+    <div class="num"><span>最长一条接力</span><b id="n-chain">0</b><span>站</span></div>
+  </div>
+  <div class="feed" id="feed"><p class="empty">还没有人留下最后一站，扫码来当第一个</p></div>
+</section>
+<script>
+/* 每 8 秒向后台要一次数据；要不到就保持上一次的内容。
+   称呼和留言是观众写的，一律用 textContent 放进页面，不拼 HTML。 */
+(() => {
+  const $ = id => document.getElementById(id);
+  const node = (tag, text, className) => {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    if (className) el.className = className;
+    return el;
+  };
+  const keyOf = card => `${card.created}|${card.from_name}|${card.note}`;
+  let seen = null, refreshRequest = 0, appliedRequest = 0;  // 上一次已经显示过的明信片；第一次加载时不放滑入动画
+
+  function show(data) {
+    const stats = data.stats || {};
+    $("n-itineraries").textContent = stats.itineraries_today || 0;
+    $("n-postcards").textContent = stats.postcards_total || 0;
+    $("n-chain").textContent = stats.longest_chain || 0;
+    const latest = data.latest || [];
+    if (!latest.length) {
+      $("feed").replaceChildren(node("p", "还没有人留下最后一站，扫码来当第一个", "empty"));
+      seen = new Set();
+      return;
+    }
+    const fresh = new Set();
+    $("feed").replaceChildren(...latest.map(card => {
+      const item = node("div", "", "card");
+      if (seen && !seen.has(keyOf(card))) fresh.add(item);
+      const line = node("div", "", "line"), place = card.place || {};
+      line.append(node("span", `🍫 ${card.from_name} 留下了 ${place.icon || "📍"} ${place.name || ""}`, "who"),
+        node("span", `第 ${card.depth} 站`, "depth"));
+      item.append(line, node("div", card.note, "note"));
+      return item;
+    }));
+    // 放不下的就不显示：最下面不留被切掉半截的卡片
+    const feed = $("feed"), bottom = feed.getBoundingClientRect().bottom + 1;
+    while (feed.children.length > 1 && feed.lastElementChild.getBoundingClientRect().bottom > bottom) feed.lastElementChild.remove();
+    // 先按静止位置裁剪，再开始滑入；transform 会改变上面量到的矩形。
+    for (const item of feed.children) if (fresh.has(item)) item.classList.add("new");
+    seen = new Set(latest.map(keyOf));
+  }
+  async function refresh() {
+    const request = ++refreshRequest;
+    try {
+      const response = await fetch("/api/wall");
+      if (response.ok) {
+        const data = await response.json();
+        // 新请求还在路上时先展示已返回的结果，只拦截比已显示结果更旧的响应。
+        if (request > appliedRequest) {
+          show(data);
+          appliedRequest = request;
+        }
+      }
+    } catch (e) { /* 网络断了：保持上一次的内容，下一轮再试 */ }
+  }
+  refresh();
+  setInterval(refresh, 8000);
+  // 公网链接可能会变（重新运行分享脚本以后）：每分钟重新取一次二维码
+  setInterval(() => { $("qr").src = "/api/qr?path=/&t=" + Date.now(); }, 60000);
+  fetch("/api/config").then(r => r.json()).then(config => {
+    if (!config.app_name) return;
+    $("brand").textContent = config.app_name;
+    document.title = `${config.app_name} · 现场大屏`;
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>

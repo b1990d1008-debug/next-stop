@@ -1,0 +1,29 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai-next/gemini-4-argon",
+  "providers": {
+    "openai-next": {
+      "name": "比赛平台 Gemini",
+      "env": ["CONTEST_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.openai-next.com/v1",
+        "apiKey": "{env:CONTEST_API_KEY}"
+      },
+      "models": {"gemini-4-argon": {"name": "Gemini 4 Argon"}}
+    }
+  },
+  "permissions": [
+    {"action": "external_directory", "resource": "*", "effect": "deny"},
+    {"action": "read", "resource": "*.env", "effect": "deny"},
+    {"action": "read", "resource": "*.env.*", "effect": "deny"},
+    {"action": "read", "resource": "*.env.example", "effect": "allow"},
+    {"action": "edit", "resource": "*.env", "effect": "deny"},
+    {"action": "subagent", "resource": "*", "effect": "deny"},
+    {"action": "shell", "resource": "*", "effect": "ask"},
+    {"action": "shell", "resource": "git status *", "effect": "allow"},
+    {"action": "shell", "resource": "git diff *", "effect": "allow"},
+    {"action": "shell", "resource": "git commit *", "effect": "deny"},
+    {"action": "shell", "resource": "git push *", "effect": "deny"}
+  ]
+}

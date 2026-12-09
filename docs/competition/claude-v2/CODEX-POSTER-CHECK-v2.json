@@ -1,0 +1,13 @@
+{
+  "source_commit": "3cf2a76c3ae95a747604939ed10f2000ece6e858",
+  "checked_by": "Codex",
+  "date": "2026-11-16",
+  "pdf_pages": 1,
+  "pdf_size_mm": [297.01, 420.03],
+  "png_size": [3508, 4961],
+  "png_dpi": [299.9994, 299.9994],
+  "png_sha256": "2adda3f2739eaa8473626a765cda6ad8697b7615e804467f176fea456466236a",
+  "pdf_sha256": "ff4ee43189fbaa239345ba31fbdbfb40b617f8373c3d9f4b0378de95930b1e7c",
+  "inspection": "Viewed full PNG and actual PDF rendered with Poppler; Chinese is readable, no visible unintended clipping or overlap. Original icon preview inspected at small sizes on light and dark backgrounds.",
+  "pending": ["User aesthetic feedback", "Verified experience URL and QR", "Actual product browser layout", "iPhone home screen icon"]
+}

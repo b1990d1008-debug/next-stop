@@ -1,0 +1,3 @@
+# Private build checks and raw recordings are not competition deliverables.
+.build/
+source-captures/

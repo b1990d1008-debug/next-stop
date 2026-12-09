@@ -1,0 +1,46 @@
+{
+  "remote_source_head": "ca8044f85bc76d184f31e897ba275254afda85e3",
+  "source_pptx_sha256": "27606561427daf2ea94edbc9ad77e89147bdb02dbca269e58697655f78c4f392",
+  "slide_count": 5,
+  "slide_size_emu": {
+    "cx": "12192000",
+    "cy": "6858000",
+    "type": "screen4x3"
+  },
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0",
+  "fonts": "Noto CJK SC subset in task-only fontconfig",
+  "inspection": "5 actual PDF-rendered pages viewed; Chinese text visible; no visible clipping or unintended text overlap",
+  "not_verified": [
+    "PowerPoint/WPS rendering",
+    "QR code (placeholder)",
+    "speaker timing",
+    "real recording",
+    "iPhone acceptance"
+  ],
+  "files": {
+    "slide-2.png": {
+      "bytes": 218396,
+      "sha256": "9e95cf07d1b4736bc10861c4352ede29d673317f1555ce6070d944c35f49309e"
+    },
+    "xiayizhan-roadshow-v1.2.pdf": {
+      "bytes": 531386,
+      "sha256": "eaa2800964b0ed1f77c10f6348e0e6c5875d26ed53cdfcd5c731198080d62f0d"
+    },
+    "slide-3.png": {
+      "bytes": 191245,
+      "sha256": "4741bc2206e068364d31406f6ef833c93369a32fd04a808e847959d3e62f3844"
+    },
+    "slide-1.png": {
+      "bytes": 117968,
+      "sha256": "4385500b64beb027da64ddb06c483644762fb10675ec2f2b51fae9782977f3f9"
+    },
+    "slide-4.png": {
+      "bytes": 176424,
+      "sha256": "a4c2226315c4b91e9ee4208026c98f82e83bb8820234592b7a96a6621a4a01cc"
+    },
+    "slide-5.png": {
+      "bytes": 238030,
+      "sha256": "d3b8dd1eede7adf3d1799c26bf767cd0311ea6dbdf903adada43e894a6edde9c"
+    }
+  }
+}

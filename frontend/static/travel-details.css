@@ -1,0 +1,11 @@
+.travel-details { margin: 4px 0 12px; padding: 0 12px; border: 1px solid var(--line, #e5e7eb); border-radius: 12px; background: #f7f9fc; font-size: 13px; color: var(--ink, #26334a); }
+.travel-details summary { min-height: 44px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; cursor: pointer; font-weight: 600; }
+.travel-details summary::before { content: "＋"; color: var(--accent, #2f6fed); }
+.travel-details[open] summary::before { content: "−"; }
+.travel-details summary span { font-size: 11px; color: var(--ink-2, #6b7280); font-weight: 400; }
+.travel-details summary:focus-visible { outline: 2px solid var(--accent, #2f6fed); outline-offset: 3px; border-radius: 5px; }
+.travel-details ol { padding-left: 22px; margin: 4px 0 12px; }
+.travel-details li { padding: 5px 0 5px 3px; line-height: 1.7; overflow-wrap: anywhere; }
+.travel-details li::marker { color: var(--accent, #2f6fed); font-weight: 600; }
+.travel-step-kind { display: inline-block; padding: 0 5px; margin-right: 7px; border-radius: 4px; color: #325273; background: #e9eff7; font-size: 11px; }
+.travel-detail-note, .travel-detail-source { margin: 7px 0 10px; line-height: 1.6; overflow-wrap: anywhere; color: var(--ink-2, #6b7280); font-size: 12px; }

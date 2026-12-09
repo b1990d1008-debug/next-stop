@@ -1,0 +1,50 @@
+.alt-dialog{box-sizing:border-box;width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid #ded5c8;border-radius:22px;background:#faf7f1;color:#243d3b;overflow:auto;box-shadow:0 28px 90px #142d3a55;font:400 15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.alt-dialog::backdrop{background:#122c3b99;backdrop-filter:blur(4px)}
+.alt-dialog *{box-sizing:border-box}
+.alt-dialog [hidden]{display:none!important}
+.alt-dialog .alt-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px;background:#faf7f1;position:sticky;top:0;z-index:2;border-bottom:1px solid #e6ded2}
+.alt-dialog h2{font-size:23px;line-height:1.4;margin:0;color:#243d3b}
+.alt-dialog h3{font-size:19px;line-height:1.5;margin:0 0 8px;color:#243d3b;overflow-wrap:anywhere}
+.alt-dialog p{margin:8px 0}
+.alt-dialog .alt-anchor{padding:12px 24px 0;margin:0;color:#61726b;overflow-wrap:anywhere}
+.alt-dialog .alt-content{padding:10px 24px 24px}
+.alt-dialog .alt-search{display:grid;grid-template-columns:minmax(180px,1fr) 140px auto;gap:12px;align-items:end}
+.alt-dialog .alt-field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#54675f;min-width:0}
+.alt-dialog input,.alt-dialog select{width:100%;min-height:44px;border:1px solid #cdcfc2;border-radius:10px;background:#fff;color:#243d3b;padding:9px 11px;font:inherit;font-size:16px;min-width:0}
+.alt-dialog .alt-primary,.alt-dialog .alt-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;border:1px solid #c8ccbd;border-radius:11px;font:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation;white-space:normal}
+.alt-dialog .alt-primary{background:#225f53;color:#fff;border-color:#225f53}
+.alt-dialog .alt-secondary{background:#fff;color:#36564b}
+.alt-dialog button:disabled{opacity:.5;cursor:default}
+.alt-dialog .alt-preferences{font-size:13px;padding:10px 13px;background:#e9eee4;color:#3c5c45;border-radius:10px;overflow-wrap:anywhere}
+.alt-dialog .alt-filters{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+.alt-dialog .alt-filters .alt-field{flex:1;min-width:130px;max-width:240px}
+.alt-dialog .alt-note,.alt-dialog .alt-source{font-size:13px;color:#687568;overflow-wrap:anywhere}
+.alt-dialog .alt-status{color:#366153;min-height:24px}
+.alt-dialog .alt-error{color:#a74624;overflow-wrap:anywhere}
+.alt-dialog .alt-error:empty{display:none}
+.alt-dialog .alt-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.alt-dialog .alt-card{background:#fff;border:1px solid #e4e4d8;border-radius:16px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.alt-dialog .alt-photo{height:174px;position:relative;background:linear-gradient(135deg,#dbe8de,#f2e4c8);display:grid;place-items:center;overflow:hidden}
+.alt-dialog .alt-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.alt-dialog .alt-photo-empty{color:#58705f;font-family:"Songti SC",serif;font-size:20px;letter-spacing:2px}
+.alt-dialog .alt-card-body{padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;flex:1}
+.alt-dialog .alt-facts{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.alt-dialog .alt-rating{color:#a95725;font-weight:600;font-size:18px}
+.alt-dialog .alt-distance,.alt-dialog .alt-address,.alt-dialog .alt-hours{font-size:13px;color:#657269;overflow-wrap:anywhere}
+.alt-dialog .alt-tags{display:flex;gap:6px;flex-wrap:wrap}
+.alt-dialog .alt-tags span{padding:3px 8px;border-radius:7px;background:#eef2e8;color:#4c684d;font-size:12px;overflow-wrap:anywhere}
+.alt-dialog .alt-card .alt-primary{margin-top:auto;align-self:stretch}
+.alt-dialog .alt-change{display:grid;gap:8px;padding:16px;border-radius:12px;background:#eaf0e6;overflow-wrap:anywhere}
+.alt-dialog .alt-end{font-weight:500;color:#37644f;padding:5px 0}
+.alt-dialog .alt-warnings{padding:14px 16px;background:#fff0db;border:1px solid #ecd1a6;border-radius:12px;color:#7c4b16;overflow-wrap:anywhere}
+.alt-dialog .alt-warnings ul{padding-left:20px;margin:8px 0 0}
+.alt-dialog .alt-notice{padding:12px;background:#eef2e7;border-radius:10px}
+.alt-dialog .alt-preview-stops{padding-left:24px;overflow-wrap:anywhere}
+.alt-dialog .alt-preview-stops li{padding:5px 0}
+.alt-dialog .alt-proposal-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.alt-dialog[data-kind="sightseeing"] .alt-photo{background:linear-gradient(135deg,#dae8ed,#e9efdb)}
+.alt-dialog[data-kind="sightseeing"] .alt-primary{background:#285e71;border-color:#285e71}
+.alt-dialog[data-kind="other"] .alt-photo{background:linear-gradient(135deg,#e5dff0,#f3ead6)}
+.alt-dialog[data-kind="other"] .alt-primary{background:#665482;border-color:#665482}
+@media(max-width:620px){.alt-dialog .alt-header{padding:14px}.alt-dialog h2{font-size:20px}.alt-dialog .alt-anchor{padding:12px 14px 0}.alt-dialog .alt-content{padding:10px 14px 20px}.alt-dialog .alt-search{grid-template-columns:minmax(0,1fr) 110px}.alt-dialog .alt-search>.alt-primary{grid-column:1/-1}.alt-dialog .alt-list{grid-template-columns:1fr}.alt-dialog .alt-photo{height:180px}.alt-dialog .alt-proposal-actions button{flex:1}}
+@media(prefers-reduced-motion:reduce){.alt-dialog::backdrop{backdrop-filter:none}}

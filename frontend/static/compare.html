@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>同一个问题，两个大脑 · 下一站</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/static/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/static/brand/mark.svg">
+<link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/safe-storage.js"></script>
+</head>
+<body>
+<main>
+  <header class="top"><div><h1>同一个问题，两个大脑</h1><p class="subtitle">工具和地图数据完全一样。左边排好就收工，右边排完再检查一遍。</p></div><div><button type="button" class="ghost" id="lang-toggle" title="切换中英文 / Switch Language" style="margin-right:8px">EN</button><a href="/">← 回去规划</a></div></header>
+  <section class="question card">
+    <div class="presets" id="presets"></div>
+    <textarea id="prompt" maxlength="200" placeholder="或者自己出一道题：写清日期、几点、从哪出发、想玩什么"></textarea>
+    <button id="start" class="primary" type="button">开始比一比</button>
+    <p id="form-error" class="error" role="alert"></p>
+  </section>
+  <section class="duel" id="duel" aria-live="polite">
+    <article class="side fast" data-side="fast"><div class="side-head"><h2>⚡ 快排</h2><span class="model" id="model-fast">加载中…</span></div><div class="clock" id="clock-fast">0.0 秒</div><span class="found" id="found-fast"></span><div class="status-row"><div class="statuses" id="statuses-fast"></div><span class="count" id="count-fast">已经动手 0 次</span></div><div class="result" id="result-fast"></div><p class="answer" id="answer-fast"></p></article>
+    <article class="side fine" data-side="fine"><div class="side-head"><h2>🎯 精排</h2><span class="model" id="model-fine">加载中…</span></div><div class="clock" id="clock-fine">0.0 秒</div><span class="found" id="found-fine"></span><div class="status-row"><div class="statuses" id="statuses-fine"></div><span class="count" id="count-fine">已经动手 0 次</span></div><div class="result" id="result-fine"></div><p class="answer" id="answer-fine"></p></article>
+  </section>
+  <section class="comparison card" id="comparison" hidden><h2>这一次的对照</h2><p id="comparison-headline" class="headline"></p><div id="comparison-table"></div><p class="footnote">数字都是程序数出来的，不是模型自己说的。谁更合适，看你赶不赶时间。</p></section>
+  <section class="summary card" id="summary"><h2 id="summary-title">累计成绩</h2><p id="summary-note">正在读取……</p><div id="summary-table"></div></section>
+</main>
+<script src="/static/i18n.js"></script>
+<script src="/static/compare.js"></script>
+</body>
+</html>

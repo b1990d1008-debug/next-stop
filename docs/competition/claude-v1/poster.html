@@ -1,0 +1,115 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>下一站 · A3 海报（Claude v1）</title>
+<!-- 可编辑源：A3 竖版 297×420mm，按 300DPI 设计为 3508×4961 像素。用 build_materials.py 截图导出。
+     从零制作，不参考旧稿。“体验二维码”位置留给提交方核验链接后放入。 -->
+<style>
+  :root{--paper:#F3EEE4;--card:#FFFDF8;--ink:#1A1D27;--red:#D9412A;--teal:#0F6F69;--gray:#66645F;--line:#D8CFBF;--peach:#F2A493}
+  *{box-sizing:border-box}
+  body{margin:0;width:3508px;height:4961px;overflow:hidden;background:var(--paper);color:var(--ink);
+       font-family:'Noto Sans CJK SC',sans-serif;position:relative}
+  .serif{font-family:'Noto Serif CJK SC',serif}
+  .mono{font-family:'Noto Sans Mono CJK SC',monospace}
+  .top{position:absolute;left:220px;top:200px;right:220px}
+  .kicker{font-size:64px;color:var(--gray);letter-spacing:6px}
+  .brand{font-size:520px;line-height:1;font-weight:700;color:var(--red);margin:60px 0 0 -20px}
+  .tag{font-size:150px;line-height:1.25;font-weight:700;margin-top:70px}
+  .sub{font-size:70px;line-height:1.5;color:var(--gray);margin-top:50px}
+  /* 线路 */
+  .route{position:absolute;left:220px;top:1720px;width:3068px;height:2050px}
+  .rail{position:absolute;left:86px;top:60px;width:20px;height:1880px;background:var(--ink)}
+  .st{position:absolute;left:0;width:3068px;height:340px}
+  .dot{position:absolute;left:36px;top:30px;width:120px;height:120px;border-radius:50%;background:var(--card);
+       border:20px solid var(--ink)}
+  .st.hot .dot{border-color:var(--red)}
+  .st.end .dot{background:var(--red);border-color:var(--red)}
+  .st h3{position:absolute;left:250px;top:0;margin:0;font-size:120px;line-height:1.2}
+  .st.hot h3{color:var(--red)}
+  .st p{position:absolute;left:250px;top:170px;margin:0;font-size:66px;line-height:1.45;color:var(--gray);width:1650px}
+  /* 右侧真实记录卡 */
+  .case{position:absolute;right:220px;top:1720px;width:1150px;background:var(--ink);color:var(--card);
+        border-radius:60px;padding:70px 80px}
+  .case .lab{font-size:44px;color:#BFB7A8}
+  .case h4{font-size:70px;line-height:1.3;margin:24px 0 36px}
+  .case ol{margin:0;padding:0;list-style:none}
+  .case li{font-size:60px;line-height:1.3;padding:22px 0;border-top:3px solid #3A3E4A}
+  .case li b{color:var(--peach);margin-right:30px}
+  .case .warn{margin-top:30px;font-size:60px;line-height:1.45;color:var(--peach)}
+  .case .note{margin-top:24px;font-size:46px;line-height:1.5;color:#BFB7A8}
+  .live{position:absolute;right:220px;top:3290px;width:1150px;border:6px solid var(--ink);border-radius:60px;padding:50px 80px;background:var(--card)}
+  .live .lab{font-size:56px;font-weight:700;color:var(--red);margin-bottom:24px}
+  .live .row{font-size:60px;line-height:1.3;padding:18px 0}
+  .live .row b{display:inline-block;width:80px;color:var(--red)}
+  /* 规则带 */
+  .rules{position:absolute;left:220px;right:220px;top:3900px}
+  .rules .h{font-size:70px;font-weight:700}
+  .chips{margin-top:44px;display:flex;flex-wrap:wrap;gap:36px}
+  .chip{font-size:60px;font-weight:700;color:var(--red);border:6px solid var(--red);border-radius:100px;
+        padding:22px 56px;background:var(--card)}
+  /* 底部 */
+  .foot{position:absolute;left:220px;right:220px;bottom:200px;height:420px;border-top:6px solid var(--ink);padding-top:70px}
+  .foot .tech{font-size:54px;line-height:1.6;color:var(--gray);width:2500px}
+  .foot .tech b{color:var(--ink)}
+  .qr{position:absolute;right:0;top:70px;width:440px;height:440px;border:6px dashed var(--gray);border-radius:30px;
+      display:flex;align-items:center;justify-content:center;text-align:center;font-size:50px;line-height:1.5;color:var(--gray);background:var(--card)}
+  .ask{font-size:84px;font-weight:700;margin-top:40px}
+  .ask span{color:var(--red)}
+</style>
+
+<div class="top">
+  <div class="kicker">AI+Agent 赛道 · 旅行规划智能体</div>
+  <div class="brand serif">下一站</div>
+  <div class="tag serif">说一句话，<br>排好能照着走的一天。</div>
+  <div class="sub">地点和路线通过高德查询，营业时间按能查到的资料提示；不满意哪一站，就只改那一站。</div>
+</div>
+
+<div class="route">
+  <div class="rail"></div>
+  <div class="st hot" style="top:0"><div class="dot"></div><h3>说一句</h3>
+    <p>“周六下午在上海逛逛，少走路。”<br>日常的一句话，不用学提示词。</p></div>
+  <div class="st" style="top:400px"><div class="dot"></div><h3>找真地点</h3>
+    <p>高德查地点、评分与营业资料；活动来自<br>活动库，另查天气。资料缺失会说明。</p></div>
+  <div class="st" style="top:800px"><div class="dot"></div><h3>算真路线</h3>
+    <p>坐哪条地铁、走几分钟，逐段真实算；<br>用时缺失，绝不当 0 分钟。</p></div>
+  <div class="st" style="top:1200px"><div class="dot"></div><h3>程序把关</h3>
+    <p>闭馆、散场、来不及，保存前先提醒你。</p></div>
+  <div class="st end" style="top:1600px"><div class="dot"></div><h3 style="color:var(--red)">只改一站</h3>
+    <p>先看预览，你确认才保存；<br>其他站不动，后面只顺延、不提前。</p></div>
+</div>
+
+<div class="case">
+  <div class="lab">真实测试 · 11-16 验收 · 出行日 11-17 周二</div>
+  <h4 class="serif">“我列了三个地方，帮我看看”</h4>
+  <ol>
+    <li><b>起</b>人民广场 10:00 出发</li>
+    <li><b>1</b>上海博物馆东馆</li>
+    <li><b>2</b>外滩</li>
+    <li><b>3</b>武康大楼</li>
+  </ol>
+  <div class="warn">⚠ 所选周二东馆不开放——已提醒<br>✓ 保持原顺序，3 段交通真实算出</div>
+  <div class="note">一次真实接口测试的结果，<br>不代表每份行程都无误。</div>
+</div>
+
+<div class="live">
+  <div class="lab">现场怎么玩</div>
+  <div class="row"><b>1</b>说出最近想去的地方</div>
+  <div class="row"><b>2</b>输入聊天框，AI 开始排</div>
+  <div class="row"><b>3</b>稍后一起看进展和结果</div>
+</div>
+
+<div class="rules">
+  <div class="h">程序检查，不靠模型自觉</div>
+  <div class="chips">
+    <div class="chip">查到闭馆会提醒</div>
+    <div class="chip">散场才到会提醒</div>
+    <div class="chip">用时缺失不当 0 分钟</div>
+    <div class="chip">只用真实地点</div>
+    <div class="chip">改一站先预览</div>
+  </div>
+</div>
+
+<div class="foot">
+  <div class="tech"><b>怎么做的：</b>Google ADK 智能体 · 13 个工具 · 比赛平台 Gemini · 高德开放平台<br>不抓取点评或小红书；没有来源的评分、价格不编。</div>
+  <div class="ask">扫码说说，<span>你最近想去哪？</span></div>
+  <div class="qr">体验二维码<br>链接核验后<br>放入此处</div>
+</div>

@@ -1,0 +1,77 @@
+[
+  {
+    "code": "seed-1",
+    "kind": "seed",
+    "from_name": "旅行管家",
+    "note": "傍晚站在桥上往东看，陆家嘴正好亮灯。这一站送给你。",
+    "place": {
+      "id": "B00155IL1T",
+      "name": "外白渡桥",
+      "icon": "🏞",
+      "category": "风景名胜",
+      "rating": 4.8,
+      "location": "121.490060,31.242896",
+      "address": "北苏州路111号",
+      "photo": "https://store.is.autonavi.com/showpic/6aa582046c50fe69487a790a1ce148f6",
+      "links": {
+        "高德地图": "https://uri.amap.com/marker?position=121.490060,31.242896&name=%E5%A4%96%E7%99%BD%E6%B8%A1%E6%A1%A5&src=travel-agent&callnative=0",
+        "小红书": "https://www.xiaohongshu.com/search_result/?keyword=%E5%A4%96%E7%99%BD%E6%B8%A1%E6%A1%A5",
+        "大众点评": "https://www.dianping.com/search/keyword/1/0_%E5%A4%96%E7%99%BD%E6%B8%A1%E6%A1%A5"
+      }
+    },
+    "city": "上海",
+    "depth": 0,
+    "owner_user_id": "",
+    "created": 1
+  },
+  {
+    "code": "seed-2",
+    "kind": "seed",
+    "from_name": "旅行管家",
+    "note": "街对面的转角是最好的机位，下午四点光线最柔。这一站送给你。",
+    "place": {
+      "id": "B00155ITJ1",
+      "name": "武康大楼",
+      "icon": "📍",
+      "category": "住宅区",
+      "rating": 4.8,
+      "location": "121.438278,31.204430",
+      "address": "淮海中路1850号",
+      "photo": "https://aos-cdn-image.amap.com/sns/ugccomment/0c9fe8c8-713b-4802-8c7a-c72b13b60005.jpeg",
+      "links": {
+        "高德地图": "https://uri.amap.com/marker?position=121.438278,31.204430&name=%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC&src=travel-agent&callnative=0",
+        "小红书": "https://www.xiaohongshu.com/search_result/?keyword=%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC",
+        "大众点评": "https://www.dianping.com/search/keyword/1/0_%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC"
+      }
+    },
+    "city": "上海",
+    "depth": 0,
+    "owner_user_id": "",
+    "created": 2
+  },
+  {
+    "code": "seed-3",
+    "kind": "seed",
+    "from_name": "旅行管家",
+    "note": "离会展中心不远，逛完展来这儿吃晚饭、看古镇亮灯。这一站送给你。",
+    "place": {
+      "id": "B0GR66UUOU",
+      "name": "上海蟠龙新天地",
+      "icon": "🛍",
+      "category": "特色商业街",
+      "rating": 4.7,
+      "location": "121.275520,31.188492",
+      "address": "徐泾镇蟠鼎路123弄8号",
+      "photo": "https://store.is.autonavi.com/showpic/606d0edb971fa9300000009114860093?type=pic",
+      "links": {
+        "高德地图": "https://uri.amap.com/marker?position=121.275520,31.188492&name=%E4%B8%8A%E6%B5%B7%E8%9F%A0%E9%BE%99%E6%96%B0%E5%A4%A9%E5%9C%B0&src=travel-agent&callnative=0",
+        "小红书": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7%E8%9F%A0%E9%BE%99%E6%96%B0%E5%A4%A9%E5%9C%B0",
+        "大众点评": "https://www.dianping.com/search/keyword/1/0_%E4%B8%8A%E6%B5%B7%E8%9F%A0%E9%BE%99%E6%96%B0%E5%A4%A9%E5%9C%B0"
+      }
+    },
+    "city": "上海",
+    "depth": 0,
+    "owner_user_id": "",
+    "created": 3
+  }
+]

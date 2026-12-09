@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>下一站 · 旅行画布演示</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/brand/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="/static/brand/mark.svg">
+  <link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="making.css">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#090f18;color:#e5e9e8;font:14px/1.8 -apple-system,"PingFang SC",sans-serif}main{max-width:860px;margin:0 auto;padding:40px 24px 64px}.demo-label{color:#d6bc91;font-size:12px;letter-spacing:.12em}h1{font:400 32px/1.5 "Songti SC",serif;margin:12px 0}p{color:#9fb0bd;max-width:680px}.demo-actions{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 12px}button{font:inherit;border:1px solid #93b5c53b;border-radius:24px;min-height:44px;padding:8px 18px;background:#142532;color:#dbe7e9;cursor:pointer}button:first-child{background:#dec8a1;color:#17232a;border-color:#dec8a1}button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:2px solid #dec8a1;outline-offset:4px}.demo-status{min-height:27px;margin:0 0 22px;font-size:12px}.demo-empty{padding:42px 24px;border:1px dashed #7b9fa52c;border-radius:20px;text-align:center;background:radial-gradient(ellipse at 50% 70%,#3770861c,transparent 70%);color:#a6bac7}.demo-note{font-size:12px;margin-top:24px}@media(max-width:540px){main{padding:24px 14px 42px}h1{font-size:27px}.demo-actions{gap:8px}button{flex:1;padding-inline:12px}.demo-label{font-size:11px}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="demo-label">界面演示 · 非实时排程</div>
+  <h1>看一份旅程，怎样展开。</h1>
+  <p>仅展示「下一站」旅行画布的动效。地名取自现有外滩精选路线，时间及操作顺序是布局示例，不是你的行程或真实查询结果。</p>
+  <div class="demo-actions">
+    <button type="button" id="demo-play">播放演示</button>
+    <button type="button" id="demo-revise" disabled>只改一站</button>
+    <button type="button" id="demo-stop" disabled>停止演示</button>
+  </div>
+  <p id="demo-status" class="demo-status" role="status">尚未播放。不会创建会话、领卡或调用模型。</p>
+  <div id="demo-empty" class="demo-empty">点「播放演示」，地点卡和光轨才会展开。</div>
+  <section id="making-studio" aria-label="旅行画布效果演示" hidden></section>
+  <p class="demo-note">可在画布内关闭动效或收起过程。系统设置为「减少动态效果」时直接呈现结果；切到后台会停止本次演示。光轨仅用于视觉串联，不是地图导航或 GPS 轨迹。</p>
+</main>
+<script src="making.js"></script>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const play = byId("demo-play"), revise = byId("demo-revise"), stop = byId("demo-stop");
+  const status = byId("demo-status"), empty = byId("demo-empty");
+  const timers = new Set(); let generation = 0, running = false, data = null, changed = false;
+  function clear() { generation++; timers.forEach(clearTimeout); timers.clear(); }
+  function later(delay, work) {
+    const token = generation;
+    const timer = setTimeout(() => { timers.delete(timer); if (running && token === generation) work(); }, delay);
+    timers.add(timer);
+  }
+  function stopDemo() {
+    if (!running) return;
+    clear(); running = false; revise.disabled = true; stop.disabled = true;
+    window.TGMaking.finish({completed: false, error: true});
+    status.textContent = "已停止演示。没有继续查询，也不会自动重新播放。";
+  }
+  play.addEventListener("click", () => {
+    clear(); running = true; changed = false; revise.disabled = true; stop.disabled = false; empty.hidden = true;
+    data = {stops: [
+      {id: "demo-nanjing", name: "南京路步行街", start: "17:00"},
+      {id: "demo-dining", name: "外滩家宴·上海菜（外滩豫园店）", start: "18:10"},
+      {id: "demo-bund", name: "外滩", start: "19:30"},
+      {id: "demo-bridge", name: "外白渡桥", start: "20:10"},
+    ]};
+    window.TGMaking.begin(); play.textContent = "重新播放";
+    status.textContent = "正在播放固定的界面演示。所有步骤、时间均为示意。";
+    later(180, () => window.TGMaking.feed({type: "status", tool: "search_places", call_id: "demo-places"}));
+    later(440, () => window.TGMaking.feed({type: "status", tool: "get_weather", call_id: "demo-weather"}));
+    later(1050, () => window.TGMaking.feed({type: "tool_result", tool: "get_weather", call_id: "demo-weather", outcome: "success", summary: "演示返回：这里展示天气资料的简短结果。"}));
+    later(1450, () => window.TGMaking.feed({type: "tool_result", tool: "search_places", call_id: "demo-places", outcome: "success", summary: "演示返回：四个地点已准备好，可以展开布局。"}));
+    later(1800, () => {
+      window.TGMaking.feed({type: "itinerary", data}); revise.disabled = false;
+      status.textContent = "演示停在首份行程。可点「只改一站」检查局部更新，或点「停止演示」。";
+    });
+  });
+  revise.addEventListener("click", () => {
+    if (!running || !data || revise.disabled) return;
+    changed = !changed; data.stops[1].start = changed ? "18:30" : "18:10";
+    window.TGMaking.feed({type: "itinerary", data});
+    status.textContent = "仅修改了第二站的示例时间。其它地点和整幅镜头不重新播放。";
+  });
+  stop.addEventListener("click", stopDemo);
+  document.addEventListener("visibilitychange", () => { if (document.hidden) stopDemo(); });
+  window.addEventListener("pagehide", () => { clear(); running = false; });
+})();
+</script>
+</body>
+</html>

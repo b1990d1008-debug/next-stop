@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>下一站</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/static/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/static/brand/mark.svg">
+<link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/making.css">
+<link rel="stylesheet" href="/static/day-gift.css">
+<link rel="stylesheet" href="/static/alternatives.css">
+<link rel="stylesheet" href="/static/stop-edit.css">
+<link rel="stylesheet" href="/static/travel-details.css">
+<link rel="stylesheet" href="/static/guide-import.css">
+<link rel="stylesheet" href="/static/suggestions.css">
+<link rel="stylesheet" href="/static/plancheck.css">
+<script src="/static/safe-storage.js"></script>
+</head>
+<body>
+<header>
+  <img class="logo" src="/static/brand/mark.svg" alt="" width="32" height="32">
+  <div class="brand"><b data-app-name>下一站</b><span data-app-tagline>说一句话，几秒看懂行程</span></div>
+  <div class="spacer"></div>
+  <div class="tabs" id="tabs">
+    <button data-tab="chat" class="on">对话</button>
+    <button data-tab="plan">行程<span class="dot" id="plan-dot" hidden></span></button>
+  </div>
+  <button class="ghost" id="lang-toggle" type="button" title="切换中英文 / Switch Language">EN</button>
+  <button class="ghost" id="buddy" type="button" title="换一个旅伴"></button>
+  <button class="ghost" id="show-inspire">灵感</button>
+  <a class="ghost" id="to-me" href="/me">👣<span> 足迹</span></a>
+  <button class="ghost" id="new-trip" title="清空，重新规划">新行程</button>
+</header>
+
+<div class="layout" id="layout" data-tab="chat">
+  <section class="chat">
+    <div id="received"></div>
+    <div id="memory"></div>
+    <div id="trip"></div>
+    <div id="messages">
+      <div class="welcome" id="welcome">
+        <h2>想去哪儿玩？</h2>
+        <p>说说时间、从哪出发、喜欢什么，我用高德的真实数据帮你排好吃喝玩乐，还会按兴趣找当天的活动。</p>
+        <button class="random-guide" type="button" data-random>🎲 随机来一份<small>不想打字？抽一个主题，我来排</small></button>
+        <button class="plancheck-entry" type="button" data-plancheck>📝 我有自己的清单<small>你定去哪，我来算时间和路线</small></button>
+        <div class="nearby" data-nearby></div>
+        <div class="personas" data-personas></div>
+        <div class="examples" id="examples"></div>
+      </div>
+    </div>
+    <div id="quick"></div>
+    <button class="ghost" id="show-making" type="button" hidden>看看行程怎样做出来 ›</button>
+    <div id="speed" hidden>
+      <div class="seg" role="group" aria-label="速度">
+        <button type="button" data-speed="fast">⚡ 快排</button>
+        <button type="button" data-speed="fine">🎯 精排</button>
+      </div>
+      <span id="speed-hint"></span>
+      <a id="compare-link" href="/compare">比一比 ›</a>
+    </div>
+    <div class="workspace-tools" aria-label="行程工具">
+      <button class="ghost" type="button" data-guide-import>参考外部攻略</button>
+      <button class="ghost" type="button" data-plancheck>体检我的清单</button>
+      <button class="ghost" type="button" data-suggestions>建议箱</button>
+    </div>
+    <div id="stop-edit-bar" hidden></div>
+    <form id="composer">
+      <textarea id="input" placeholder="例如：11月21号下午在国家会展中心，对 AI Agent 感兴趣，晚上想去外滩" rows="1"></textarea>
+      <button class="send" id="send" type="submit">发送</button>
+    </form>
+  </section>
+
+  <section class="plan" id="plan">
+    <div id="guide-bar" hidden></div>
+    <form id="guide-play" hidden></form>
+    <div id="guide-notice" role="status" hidden></div>
+    <button class="ghost" id="back-to-mine" hidden>← 回到我的行程</button>
+    <section id="making-studio" hidden aria-label="行程制作台"></section>
+    <div id="head"></div>
+    <div id="plan-report" role="status" hidden></div>
+    <div id="map"><div class="nomap" id="nomap">地图加载中…</div></div>
+    <div class="legend" id="legend" hidden>
+      <span><i style="border-color:var(--walk);border-top-style:dashed"></i>步行</span>
+      <span><i style="border-color:var(--subway)"></i>地铁</span>
+      <span><i style="border-color:var(--bus)"></i>公交</span>
+      <span><i style="border-color:var(--drive)"></i>打车</span>
+    </div>
+    <div id="inspire">
+      <button class="ghost import-inspire" type="button" data-guide-import>粘贴攻略，排成我的行程</button>
+      <label id="city-row">城市<input id="city" list="city-options" maxlength="10" autocomplete="off" aria-label="城市"></label>
+      <datalist id="city-options"><option value="上海"></option><option value="北京"></option><option value="杭州"></option><option value="成都"></option><option value="广州"></option><option value="深圳"></option><option value="南京"></option><option value="苏州"></option><option value="西安"></option><option value="重庆"></option><option value="武汉"></option><option value="长沙"></option><option value="厦门"></option><option value="青岛"></option></datalist>
+      <button class="random-guide" type="button" data-random>🎲 随机来一份<small>不想打字？抽一个主题，我来排</small></button>
+      <button class="plancheck-entry" type="button" data-plancheck>📝 我有自己的清单<small>你定去哪，我来算时间和路线</small></button>
+      <div class="nearby" data-nearby></div>
+      <div class="personas" data-personas></div>
+      <section id="editor-section"><h2>编辑精选</h2><div class="guide-strip" id="editor-guides"></div></section>
+      <section id="creator-section" hidden><h2>达人攻略</h2><div class="guide-strip" id="creator-guides"></div></section>
+      <section><div class="guide-section-title"><h2>大家的攻略</h2><div id="guide-sort"><button type="button" data-sort="hot" class="on">最热</button><button type="button" data-sort="new">最新</button></div></div><div class="guide-grid" id="user-guides"></div></section>
+      <section id="saved-section" hidden><h2>我的攻略和收藏</h2><div class="guide-grid" id="saved-guides"></div></section>
+    </div>
+    <div id="timeline" hidden></div>
+  </section>
+</div>
+<div class="float-ask"><button id="back-to-chat">继续对话 / 修改行程</button></div>
+<dialog id="envelope" aria-labelledby="envelope-title"><div id="envelope-card"></div></dialog>
+<dialog id="guide-dialog" aria-labelledby="guide-dialog-title">
+  <button class="ghost dialog-close" type="button" aria-label="关闭">关闭</button>
+  <div id="guide-dialog-content"></div>
+</dialog>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/making.js"></script>
+<script src="/static/day-gift.js"></script>
+<script src="/static/alternatives.js"></script>
+<script src="/static/calendar.js"></script>
+<script src="/static/stop-edit.js"></script>
+<script src="/static/travel-details.js"></script>
+<script src="/static/guide-import.js"></script>
+<script src="/static/suggestions.js"></script>
+<script src="/static/plancheck.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/buddy.js"></script>
+<script src="/static/guides.js"></script>
+<script src="/static/personas.js"></script>
+<script src="/static/postcard.js"></script>
+<script src="/static/coord.js"></script>
+<script src="/static/nearby.js"></script>
+</body>
+</html>

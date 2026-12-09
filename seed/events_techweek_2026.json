@@ -1,0 +1,4971 @@
+[
+ {
+  "id": "tw26-1120-ai-1005",
+  "title": "主旨演讲",
+  "start": "2026-11-20T10:05:00+08:00",
+  "end": "2026-11-20T10:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1020",
+  "title": "开场致词",
+  "start": "2026-11-20T10:20:00+08:00",
+  "end": "2026-11-20T10:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "邓艳（上海长三角先进制造业发展研究院 执行院长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1025",
+  "title": "脑机接口：从前沿科技到未来产业",
+  "start": "2026-11-20T10:25:00+08:00",
+  "end": "2026-11-20T10:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "王守岩教授（脑智天地·脑机接口科创转化中心主任 复旦大学神经调控与脑机接口研究中心主任）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1030",
+  "title": "AI 时代的科技共创趋势",
+  "start": "2026-11-20T10:30:00+08:00",
+  "end": "2026-11-20T10:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "张涛（少数派平台创始人 烧麦网络 CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1030",
+  "title": "人机共协计算：对后AI 时代人机交互与工业 5.0 的思考”",
+  "start": "2026-11-20T10:30:00+08:00",
+  "end": "2026-11-20T10:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "王晨（上海工程技术大学设计学院 副教授）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1030",
+  "title": "2026–2030：算力网络的国家战略与投资趋势",
+  "start": "2026-11-20T10:30:00+08:00",
+  "end": "2026-11-20T10:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1030",
+  "title": "新能源下半场的双引擎：AI 赋能与全球化出海",
+  "start": "2026-11-20T10:30:00+08:00",
+  "end": "2026-11-20T10:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资"
+  ],
+  "description": "全球能源转型进入下半场，增量竞争让位于系统效率红利。本演讲从全球能源数据研究者与产业推动者的双重视角，剖析驱动中国新能源产业的两大引擎——AI赋能与全球化出海：AIDC如何驱动电力行业重构，源-网-储投资机遇？AI如何重构新能源资产估值与电力交易逻辑？绿电直连机制如何助力产业出海？中国新能源企业又如何在全球化适配中走出差异化路径？演讲将以数据洞察与实践案例，剖析新能源下半场的发展。",
+  "speakers": [
+   "邓思梦（睿咨得能源 高级分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1040",
+  "title": "炉边会谈：一张蓝图，五支力量——虹桥如何用\"协同\"定义中国科创的下一个十年",
+  "start": "2026-11-20T10:40:00+08:00",
+  "end": "2026-11-20T11:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1050",
+  "title": "植入式脑机接口的医学之路",
+  "start": "2026-11-20T10:50:00+08:00",
+  "end": "2026-11-20T11:10:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "苏涛（深圳微灵医疗科技有限公司 副总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1055",
+  "title": "对话一线 AI 创始人之后：具身智能的下半场，资本在等什么",
+  "start": "2026-11-20T10:55:00+08:00",
+  "end": "2026-11-20T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "机器人",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "张浩宇（赛思开源（Science Open Source）创始人 & CEO 《AI校长说·AI相对论》主理人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1055",
+  "title": "实现速度与全球可扩展性的数字化卓越三大支柱",
+  "start": "2026-11-20T10:55:00+08:00",
+  "end": "2026-11-20T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Christoph WEBER（AutoForm 中国区总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1055",
+  "title": "印度尼西亚数据中心热潮：打造东南亚下一个数字强国",
+  "start": "2026-11-20T10:55:00+08:00",
+  "end": "2026-11-20T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "Erick HADI（印度尼西亚数据中心生态委员会 秘书长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1055",
+  "title": "AI推动能源更智能、更可靠、更普惠",
+  "start": "2026-11-20T10:55:00+08:00",
+  "end": "2026-11-20T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "对于星星充电而言，AI的意义并不止于提升效率，更在于让技术真正进入产业、服务公众。面向未来，星星充电将继续坚持技术创新与用户价值并重，推动人工智能与新能源深度融合，让能源更智能、更可靠、更普惠，也让中国新能源技术和能源数字化能力走向更广阔的世界。星星充电希望推动从“看得见的AI”，走向“切实可感受到的价值”；从能源韧性到能源平权，让技术红利惠及更多人；从中国实践走向全球赋能，推动能源能力共享。所以，从充电基础设施，到储能、微电网，再到虚拟电厂和能源数字化，星星充电正在将多年积累的产品、技术和运营能力带向更多国家和地区，以十余年新能源领域的实践积累，持续探索AI与能源融合的更多可能。",
+  "speakers": [
+   "王迪（星星充电首席技术官 万帮数字能源产品研发高级副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1115",
+  "title": "脑机接口：从动物到人的安全性评价及转化",
+  "start": "2026-11-20T11:15:00+08:00",
+  "end": "2026-11-20T11:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "魏旭峰（江苏美凤力医疗科技有限公司 董事长兼总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1120",
+  "title": "机器人研究的趋势、方向与未来前沿",
+  "start": "2026-11-20T11:20:00+08:00",
+  "end": "2026-11-20T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1120",
+  "title": "谁来定义下一代 AI 硬件？",
+  "start": "2026-11-20T11:20:00+08:00",
+  "end": "2026-11-20T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "王乐（上海喜梨信息科技有限公司 创始人兼首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1120",
+  "title": "通用AI能源机器人：赋能源网荷储智慧能源系统自主协同与高效调度",
+  "start": "2026-11-20T11:20:00+08:00",
+  "end": "2026-11-20T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "俞国新（海尔新能源科技股份有限公司 首席技术官兼研究院院长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1120",
+  "title": "全球电信运营商的下一代移动基础设施战略",
+  "start": "2026-11-20T11:20:00+08:00",
+  "end": "2026-11-20T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "当 AI 遇见 6G",
+  "speakers": [
+   "杨光（Omdia (Informa Techtarget) 高级首席分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1130",
+  "title": "从中国创新到全球协作：大型药企如何验证中国创新",
+  "start": "2026-11-20T11:30:00+08:00",
+  "end": "2026-11-20T11:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "Harm-Jan BORGELD博士（罗氏 副总裁兼全球合作部亚洲区负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1140",
+  "title": "小组讨论：脑机接口技术创新及应用前瞻探讨",
+  "start": "2026-11-20T11:40:00+08:00",
+  "end": "2026-11-20T12:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "徐睿（美凤力集团 海外事务负责人 GoldenWing Medical Inc. 首席执行官）",
+   "魏旭峰（江苏美凤力医疗科技有限公司 董事长兼总经理）",
+   "陈小栋（广州万怡泽康医疗器械有限公司 总经理）",
+   "钟志辉（江苏美凤力医疗科技有限公司 副总）",
+   "苏涛（深圳微灵医疗科技有限公司 副总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1145",
+  "title": "科技赋能交通与能源基础设施：让创新在亚洲新兴经济体创造发展实效",
+  "start": "2026-11-20T11:45:00+08:00",
+  "end": "2026-11-20T12:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "郭世豪（亚洲基础设施投资银行 技术赋能基础设施领域专家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1145",
+  "title": "谁将构建全球下一代数字骨干网？",
+  "start": "2026-11-20T11:45:00+08:00",
+  "end": "2026-11-20T12:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Rocky SCOPELLITI 教授（未来学家，《感知机器》《有意识代码》《合成灵魂》的作者 11:45 -）",
+   "原博（预见资本 创始合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1145",
+  "title": "当巨轮有了“大脑“—— 航运大模型如何帮助全球制造供应链“主动避险”",
+  "start": "2026-11-20T11:45:00+08:00",
+  "end": "2026-11-20T12:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "韩懿（中远海运科技股份有限公司 研发创新中心总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1155",
+  "title": "小组讨论：打造 AI 就绪型社会：推动应用普及与建设 AI 素养的重要性",
+  "start": "2026-11-20T11:55:00+08:00",
+  "end": "2026-11-20T12:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "苏廉节（Omdia (Informa TechTarget) 人工智能首席分析师）",
+   "郭律（矩阵起源 AI首席科学家）",
+   "陈澍（亚洲集团 合伙人兼数字业务主席）",
+   "谭晓生（北京赛博英杰科技有限公司 创始人兼董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1210",
+  "title": "超越创新：在新兴市场打造绿色科技企业",
+  "start": "2026-11-20T12:10:00+08:00",
+  "end": "2026-11-20T12:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Clarissa Olivia SUSANTO（INFIEN ENERGY 联合创始人兼首席商务官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1330",
+  "title": "从人力驱动到数智驱动：寄递全流程无人化实践",
+  "start": "2026-11-20T13:30:00+08:00",
+  "end": "2026-11-20T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "凌宁（中国邮政 寄递事业部无人车项目全国运营总监）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1330",
+  "title": "中国词元工厂的建设趋势分析",
+  "start": "2026-11-20T13:30:00+08:00",
+  "end": "2026-11-20T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "詹墨磊（Omdia (Informa Techtarget) 高级首席分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1330",
+  "title": "行动手册：如何在资本稀缺时实现增长",
+  "start": "2026-11-20T13:30:00+08:00",
+  "end": "2026-11-20T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "Laurie FULLER（Raiven Capital 合伙人 谷歌创业计划导师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1330",
+  "title": "构建AI Native的未来：跨行业实践与启示",
+  "start": "2026-11-20T13:30:00+08:00",
+  "end": "2026-11-20T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "宁宁（零一万物 国际业务与AI咨询副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1340",
+  "title": "AI+制造，新一代智能制造发展方向与机遇解析",
+  "start": "2026-11-20T13:40:00+08:00",
+  "end": "2026-11-20T14:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1355",
+  "title": "炉边对话：治理进行时：开发可安全扩展的高级 AI",
+  "start": "2026-11-20T13:55:00+08:00",
+  "end": "2026-11-20T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "Wei-Shen WONG（WatersTechnology 亚洲区编辑）",
+   "Alvaro GARRIDO（渣打银行 集团首席信息官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1355",
+  "title": "海底光缆、卫星与全球连接的未来",
+  "start": "2026-11-20T13:55:00+08:00",
+  "end": "2026-11-20T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Despina Panayiotou THEODOSIOU（Tototheo Global联席首席执行官 13:55 -）",
+   "刘树春（上海鲲言智能科技有限公司 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1355",
+  "title": "人工智能重塑药物研发价值链",
+  "start": "2026-11-20T13:55:00+08:00",
+  "end": "2026-11-20T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "王景烨（L.E.K. 中国区业务负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1355",
+  "title": "中国新能源汽车出海-智能化视角的变革和应对",
+  "start": "2026-11-20T13:55:00+08:00",
+  "end": "2026-11-20T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "刘晓晨（一汽奔腾股份有限公司 高级产品专家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1405",
+  "title": "从云端到终端：装备制造业人工智能的落地路径",
+  "start": "2026-11-20T14:05:00+08:00",
+  "end": "2026-11-20T14:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1420",
+  "title": "炉边对话：构建支撑全球 AI 雄心所需的基础设施",
+  "start": "2026-11-20T14:20:00+08:00",
+  "end": "2026-11-20T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "Winston THOMAS（Enterprise Tech Intelligence 特约编辑）",
+   "Simon NINAN（日立集团企业战略高级副总裁 日立数据管理公司首席战略官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1420",
+  "title": "健康智能体：从精准筛查到精准管理",
+  "start": "2026-11-20T14:20:00+08:00",
+  "end": "2026-11-20T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "高建雄（爱康集团 技术副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1420",
+  "title": "从“驾驶工具”到“第三生活空间”：汽车电子如何重构未来娱乐生态",
+  "start": "2026-11-20T14:20:00+08:00",
+  "end": "2026-11-20T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "姚磊竑（中国电子音响行业协会 副秘书长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1420",
+  "title": "硬科技新融资格局：国有资本、企业风投（CVC）与美元基金的退潮",
+  "start": "2026-11-20T14:20:00+08:00",
+  "end": "2026-11-20T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "周颖华（孚腾资本 投资合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1420",
+  "title": "从边缘到骨干：以光子技术扩展 AI 基础设施",
+  "start": "2026-11-20T14:20:00+08:00",
+  "end": "2026-11-20T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "数据中心内部：面向 scale up/scale out 的光互连",
+  "speakers": [
+   "吕名扬（Omdia (Informa Techtarget) 高级首席分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1425",
+  "title": "行业大模型+智能体：AI重塑电力与新能源全链竞争力的正泰实践",
+  "start": "2026-11-20T14:25:00+08:00",
+  "end": "2026-11-20T14:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1445",
+  "title": "2026中国网络安全市场趋势分析",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "谭晓生（北京赛博英杰科技有限公司 创始人兼董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1445",
+  "title": "从仿真到量产：物理AI如何跨越验证鸿沟",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "窦司昂（五一视界副总裁 Aperdata AI 首席运营官兼董事）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1445",
+  "title": "江南造船智能制造探索与实践",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "陈浩（江南造船（集团）有限责任公司江南研究院院长助理 5G智能制造创新实验室主任）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1445",
+  "title": "从中国到全球新兴市场：哪些技术能力真正“走得出去”，哪些走不出去？",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1445",
+  "title": "从“能回答”到“能行动”：AI 自主性的治理之道",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "陈鸣彪（Rezolve AI 亚太区董事总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1445",
+  "title": "AI + 脂质纳米颗粒（LNP）技术突破及在抗衰老中的应用",
+  "start": "2026-11-20T14:45:00+08:00",
+  "end": "2026-11-20T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "朱宇超（汉信生物 总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1505",
+  "title": "从数字化落地到数据驱动：汽车柔性制造与新一代AI的融合",
+  "start": "2026-11-20T15:05:00+08:00",
+  "end": "2026-11-20T15:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "谢宏伟（上汽大通 智能制造数字化负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1510",
+  "title": "AI可见度：企业如何在AI搜索中被发现和选中",
+  "start": "2026-11-20T15:10:00+08:00",
+  "end": "2026-11-20T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "Jake SCHINCARIOL（Rephorm AI 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1510",
+  "title": "用AI对抗AI：AI时代安全管理实践分享",
+  "start": "2026-11-20T15:10:00+08:00",
+  "end": "2026-11-20T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "沈勇（云安全联盟 上海分会主席）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1510",
+  "title": "以AI Agentic范式创造智能汽车空间新体验",
+  "start": "2026-11-20T15:10:00+08:00",
+  "end": "2026-11-20T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1510",
+  "title": "不是更快，而是更对 —— AI Native 时代数据基础设施的范式转移",
+  "start": "2026-11-20T15:10:00+08:00",
+  "end": "2026-11-20T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "郭律（矩阵起源 AI首席科学家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1510",
+  "title": "AI+ 量子计算：搜寻下一个十亿美元级 GLP 靶点的“瑞士军刀”",
+  "start": "2026-11-20T15:10:00+08:00",
+  "end": "2026-11-20T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "李翛然（医图生科（苏州）生命科学技术 CEO兼联合创始人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1525",
+  "title": "工业机器人与新一代智能制造",
+  "start": "2026-11-20T15:25:00+08:00",
+  "end": "2026-11-20T15:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1535",
+  "title": "为L3而设计的智舱体验 - 从疗愈到舒享安全",
+  "start": "2026-11-20T15:35:00+08:00",
+  "end": "2026-11-20T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Claire CHING（福特汽車 副商业设计总监）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1535",
+  "title": "从单点突破到网络协同：AI重塑医疗器械全生命周期",
+  "start": "2026-11-20T15:35:00+08:00",
+  "end": "2026-11-20T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "周子捷（万益特中国 数字化创新总监）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1535",
+  "title": "案例分享：HELM 如何从试验走向安全应用",
+  "start": "2026-11-20T15:35:00+08:00",
+  "end": "2026-11-20T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Mantas MAZEIKIS（HELM AG Thailand 首席信息安全官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1535",
+  "title": "养老机器人的“元年”，创业公司怎么活下来？",
+  "start": "2026-11-20T15:35:00+08:00",
+  "end": "2026-11-20T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "李嘉俊（上海木液算智能科技有限公司 首席技术官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1535",
+  "title": "超越算力：AI 时代跨境投资的“制度套利”与“信任赤字”",
+  "start": "2026-11-20T15:35:00+08:00",
+  "end": "2026-11-20T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "Stephen PHILLIPS（世联视界咨询有限公司 创始人兼首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1545",
+  "title": "以机器人开放平台加速物理AI产业化与规模化应用",
+  "start": "2026-11-20T15:45:00+08:00",
+  "end": "2026-11-20T16:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1600",
+  "title": "每日进化，从DI到AI",
+  "start": "2026-11-20T16:00:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "刘宇（每日互动股份有限公司 总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-infra-1600",
+  "title": "架构未来：面向 2035 的数字系统",
+  "start": "2026-11-20T16:00:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Alex CHI（SP Setia 首席信息与数字官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-life-1600",
+  "title": "从设备到生态：AI时代的医疗创新与产业转化",
+  "start": "2026-11-20T16:00:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "马文喜（卡尔蔡司（上海）管理有限公司 大中华区质量合规经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-mobility-1600",
+  "title": "从“造车的人”到“连桥的人”——一个技术规划者的产业协同观察",
+  "start": "2026-11-20T16:00:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "杨永喆（上海市交通电子行业协会 副秘书长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-startup-1600",
+  "title": "从文化记忆到数字智能：人机协作如何推动活态文化遗产数字化与全球传播",
+  "start": "2026-11-20T16:00:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "安静（创始人兼研究负责人 上海燊越文化传播有限公司）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-industry-1605",
+  "title": "精密制造能力在具身智能机器人领域的迁移与创新",
+  "start": "2026-11-20T16:05:00+08:00",
+  "end": "2026-11-20T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "汤学华（上海徕木电子股份有限公司 创新研究院副院长、博士/教授）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-ai-1625",
+  "title": "【炉边对话】日本制造业的重塑——共创下一代智能工业",
+  "start": "2026-11-20T16:25:00+08:00",
+  "end": "2026-11-20T16:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Zubair AHMED（Verbex.AI 创始人兼CEO）",
+   "Yu ARUGA（ICMG Ventures 董事总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-0950",
+  "title": "全球科技创新版图：新兴机遇在哪里?",
+  "start": "2026-11-21T09:50:00+08:00",
+  "end": "2026-11-21T10:10:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-0955",
+  "title": "立足概念验证，迈向产业落地：AI 开启中国创新药出海新范式",
+  "start": "2026-11-21T09:55:00+08:00",
+  "end": "2026-11-21T10:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资",
+   "芯片算力",
+   "医疗健康"
+  ],
+  "description": "当前AI正从“概念验证”走向“产业落地”，中国创新药全球化亟需新范式。从三组数据看：2025年创新药获批76个创新高；对外授权1365亿美元为上年2.5倍；2026上半年1100亿美元——中国创新药已从“跟随者”向“引领者”迈进。两大路径清晰可见：一是AI 重塑产业，药物发现、临床研发、智能制造三大场景加速落地，需跨越数据、算力、监管三道坎；二是出海重构格局，实现从产品出海到能力出海、从一次性授权到多元化合作、从单点交易到全链条生态的三重重构。希望政产学研协同、把握窗口期，共同把中国创新药的旗帜插上全球医药产业制高点。",
+  "speakers": [
+   "陈少雄（上海市生物医药行业协会 执行会长兼秘书长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-0955",
+  "title": "为什么人机协作是新的竞争优势",
+  "start": "2026-11-21T09:55:00+08:00",
+  "end": "2026-11-21T10:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Oliver TIAN（Global Robot Cluster 副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-0955",
+  "title": "从功能到智能体：AI重新定义汽车新探索",
+  "start": "2026-11-21T09:55:00+08:00",
+  "end": "2026-11-21T10:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "徐志刚（北京汽车研究总院有限公司 智能驾驶专业总师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-0955",
+  "title": "“从源到芯，算力协同”——为AIDC加“电”阳光",
+  "start": "2026-11-21T09:55:00+08:00",
+  "end": "2026-11-21T10:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "吴双鹤（阳光源智 架构师）",
+   "张迪（阳光源智 AIDC事业部总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1000",
+  "title": "从药效验证到成果转化：海枫赋能新药全球化的实践模式",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T10:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "王莉（成都华西海圻医药科技有限公司创始人、原董事长、首席科学家 成都海枫生物科技有限公司创始人、首席科学家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1010",
+  "title": "圆桌讨论：全球创新经济的多极化趋势",
+  "start": "2026-11-21T10:10:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1020",
+  "title": "自主工厂可能是个伪命题 ——工业AI真正需要自主的是什么？",
+  "start": "2026-11-21T10:20:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "姚凯（协济工业科技（苏州）有限公司 首席技术官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1020",
+  "title": "人工智能如何帮助我们找到更好的药物：从分子设计到生物学基础模型",
+  "start": "2026-11-21T10:20:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "赖力鹏（晶泰科技 联合创始人、首席创新官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1020",
+  "title": "AIDC高密负载能源治理方案",
+  "start": "2026-11-21T10:20:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "何钊孝（深圳市盛弘电气股份有限公司 AIDC事业部亚太区互联网行业总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1020",
+  "title": "分子创新・数据驱动・人工智能：探索从早期发现到临床价值的创新路径",
+  "start": "2026-11-21T10:20:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "窦登峰（成都先导药物开发股份有限公司 战略与规划副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1020",
+  "title": "Robotaxi 商业化拐点：从示范区到全城运营的安全与经济平衡",
+  "start": "2026-11-21T10:20:00+08:00",
+  "end": "2026-11-21T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "黄俊（小马智行 副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1040",
+  "title": "JAK2/FLT3/CDK3三靶点抑制剂马来酸氟诺替尼治疗骨髓纤维化的临床转化",
+  "start": "2026-11-21T10:40:00+08:00",
+  "end": "2026-11-21T11:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "陈俐娟（成都赜灵生物医药科技股份有限公司 创始人/CEO/董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1040",
+  "title": "嘉宾对谈：",
+  "start": "2026-11-21T10:40:00+08:00",
+  "end": "2026-11-21T11:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1045",
+  "title": "模块化算力中心基础设施方案及案例",
+  "start": "2026-11-21T10:45:00+08:00",
+  "end": "2026-11-21T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "李祯（深圳孚洛森科技有限公司 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1045",
+  "title": "汽车物理AI：让智能化走向规模化量产",
+  "start": "2026-11-21T10:45:00+08:00",
+  "end": "2026-11-21T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "刘运程（Omdia (Informa Techtarget) 资深分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1045",
+  "title": "从生成式AI到智能体企业：AI Agent如何重构化工公司的运营模式",
+  "start": "2026-11-21T10:45:00+08:00",
+  "end": "2026-11-21T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent"
+  ],
+  "description": "",
+  "speakers": [
+   "龚勇（阿科玛 大中华区首席信息官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1045",
+  "title": "人工智能驱动变构药物开发 - 攻克难成药靶点",
+  "start": "2026-11-21T10:45:00+08:00",
+  "end": "2026-11-21T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "石磊磊（宇道生物 AI平台负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1100",
+  "title": "认知地图的时空可塑性",
+  "start": "2026-11-21T11:00:00+08:00",
+  "end": "2026-11-21T11:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "苗成林（北京大学 研究员）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1100",
+  "title": "圆桌讨论：",
+  "start": "2026-11-21T11:00:00+08:00",
+  "end": "2026-11-21T11:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1110",
+  "title": "人类增强：提升工作而非取代工人",
+  "start": "2026-11-21T11:10:00+08:00",
+  "end": "2026-11-21T11:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "洪诚邑（Chartered Software Developer Association主席 11:10 -）",
+   "包鹏志（寅家科技 智能座舱产品线负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1110",
+  "title": "AI for Nano——从“靶点时代”进入“递送时代”的创新药范式变革",
+  "start": "2026-11-21T11:10:00+08:00",
+  "end": "2026-11-21T11:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "王文首（剂泰科技 联合创始人，执行董事兼首席运营官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1110",
+  "title": "超级电容赋能AIDC与新型电力系统",
+  "start": "2026-11-21T11:10:00+08:00",
+  "end": "2026-11-21T11:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "李卫东（深圳市今朝时代股份有限公司 首席技术官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1120",
+  "title": "蛋白降解技术在肿瘤和自身免疫性疾病药物开发中的进展",
+  "start": "2026-11-21T11:20:00+08:00",
+  "end": "2026-11-21T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "陈元伟（海创药业股份有限公司 创始人、董事长、总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1130",
+  "title": "嘉宾对谈：",
+  "start": "2026-11-21T11:30:00+08:00",
+  "end": "2026-11-21T11:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1135",
+  "title": "中国智驾出海：从 L2 量产到 L4 运营的全球化路径",
+  "start": "2026-11-21T11:35:00+08:00",
+  "end": "2026-11-21T11:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "杨永平（亿欧执行总经理 亿欧汽车总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1135",
+  "title": "HFO制冷剂在数据中心冷水机组及下一代两相冷板液冷技术的应用",
+  "start": "2026-11-21T11:35:00+08:00",
+  "end": "2026-11-21T11:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "王钰钰（索致泰 亚太区资深战略市场经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1135",
+  "title": "AI时代的企业数智化转型",
+  "start": "2026-11-21T11:35:00+08:00",
+  "end": "2026-11-21T11:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "耿峰（中集青岛冷藏产业基地 首席信息官 | 青岛工匠）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1135",
+  "title": "小组讨论：AI赋能医疗产业：从技术突破到生态协同",
+  "start": "2026-11-21T11:35:00+08:00",
+  "end": "2026-11-21T12:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "姚涤松（浦东新区咨询管理行业协会、人工智能应用发展委员会 副主任）",
+   "高景龙（谷斗科技（上海）有限公司 创始人兼首席执行官）",
+   "刘肇宁（北京万相未然科技有限公司 联合创始人兼首席执行官）",
+   "黄绮军（上海奇复科技有限公司 创始人、首席科学家）",
+   "刘娜（强生医疗器材（上海）有限公司 供应链经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1140",
+  "title": "创新技术药物非临床研发评价平台",
+  "start": "2026-11-21T11:40:00+08:00",
+  "end": "2026-11-21T12:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "朱睿明（成都华西海圻医药科技有限公司 总监）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1200",
+  "title": "算电协同：当算力成为能耗主体，运营商如何给 AI 建\"绿色心脏\"",
+  "start": "2026-11-21T12:00:00+08:00",
+  "end": "2026-11-21T12:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1200",
+  "title": "当智能工业\"下海\"：准工业化平台如何重写船舶制造逻辑",
+  "start": "2026-11-21T12:00:00+08:00",
+  "end": "2026-11-21T12:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1330",
+  "title": "从药物发现到药物工程",
+  "start": "2026-11-21T13:30:00+08:00",
+  "end": "2026-11-21T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "朱鹏程（ATLATL飞镖创新中心 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1330",
+  "title": "圆桌讨论：出海2.0共性挑战：跨越市场进入",
+  "start": "2026-11-21T13:30:00+08:00",
+  "end": "2026-11-21T14:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "傅瑾（普华永道中国 中部市场主管合伙人）",
+   "陈锴（动脉橙科技 合伙人兼国际业务总经理）",
+   "傅广锐（金杜律师事务所 合伙人）",
+   "王桢梁（普华永道中国 国际税务服务合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1330",
+  "title": "从GPU到绿电：AIDC赛道，资本在下注什么？",
+  "start": "2026-11-21T13:30:00+08:00",
+  "end": "2026-11-21T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "陈峻（时石资本 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1330",
+  "title": "基于合规一致性的数字化转型和变革-MES系统和支撑体系建设思路",
+  "start": "2026-11-21T13:30:00+08:00",
+  "end": "2026-11-21T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "杨彬（ISPE中国数字化与 AI 实践社区 副主席）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1335",
+  "title": "基于AI大模型的mRNA肿瘤疫苗的开发",
+  "start": "2026-11-21T13:35:00+08:00",
+  "end": "2026-11-21T13:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "杨海涛（瑞美奥纳（广州）生物医药技术 董事长兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1350",
+  "title": "钠锂协同促进源网荷储算一体化发展",
+  "start": "2026-11-21T13:50:00+08:00",
+  "end": "2026-11-21T14:10:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "彭宽宽（上海派能科技股份有限公司 营销中心副总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1355",
+  "title": "跨越“达尔文死海”：一位教授创业者的具身智能“产教融合”十年实验",
+  "start": "2026-11-21T13:55:00+08:00",
+  "end": "2026-11-21T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "魏洪兴（北京航空航天大学具身智能机器人研究院院长 遨博（北京）智能科技有限公司董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1355",
+  "title": "互联工厂：工业物联网、边缘计算与实时运营",
+  "start": "2026-11-21T13:55:00+08:00",
+  "end": "2026-11-21T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "Leslie GYERTSON（Metis Advice 联合创始人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1355",
+  "title": "智算底座 × 全球技术本土化运营：企业数智化转型的可信交付之道",
+  "start": "2026-11-21T13:55:00+08:00",
+  "end": "2026-11-21T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "汤涛（世纪互联上海蓝云网络科技有限公司 首席技术官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1355",
+  "title": "AI for Science——打造AI科学家，推动研发智能化升级",
+  "start": "2026-11-21T13:55:00+08:00",
+  "end": "2026-11-21T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "张鹏（深势科技 生命科学事业部总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1415",
+  "title": "特定表位AI抗体从头设计赋能抗体药物研发-技术原理-应用现状与破局之道",
+  "start": "2026-11-21T14:15:00+08:00",
+  "end": "2026-11-21T14:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "王天元（科迈生物 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1415",
+  "title": "跨境算力基础设施出海：中国大容量储能产品赋能亚洲AIDC，合规与供应链协同",
+  "start": "2026-11-21T14:15:00+08:00",
+  "end": "2026-11-21T14:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "马晶（楚能新能源 亚洲区域总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1420",
+  "title": "当错误成为共识：AI时代，可信知识如何守住底线",
+  "start": "2026-11-21T14:20:00+08:00",
+  "end": "2026-11-21T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "胡昌杰（Taylor & Francis出版集团 科研诚信 副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1420",
+  "title": "工业AI的全球发展与产业价值",
+  "start": "2026-11-21T14:20:00+08:00",
+  "end": "2026-11-21T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "高智韬（IndustrialMind.ai 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1420",
+  "title": "算力与能源的融合重构: AIDC进入“算电协同”新时代",
+  "start": "2026-11-21T14:20:00+08:00",
+  "end": "2026-11-21T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "康凯（天合昱电总经理 天合光能AIDC事业部产品中心负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1430",
+  "title": "圆桌讨论：重构全球生物医药",
+  "start": "2026-11-21T14:30:00+08:00",
+  "end": "2026-11-21T15:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "袁良健（普华永道中国 医疗健康行业税务主管合伙人）",
+   "吴丽莉（武田中国br>数字化渠道与执行团队负责人 杨一 -）",
+   "陆庭麟（元生资本 合伙人）",
+   "石磊磊（宇道生物 AI平台负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1435",
+  "title": "治疗性肿瘤疫苗的开发策略",
+  "start": "2026-11-21T14:35:00+08:00",
+  "end": "2026-11-21T14:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "陈丽娟（香港顺谱医药科技 首席运营官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1440",
+  "title": "微网为王，从工商业到千行百业",
+  "start": "2026-11-21T14:40:00+08:00",
+  "end": "2026-11-21T15:10:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "李晶晶（高斯宝电气 新能源产品线总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1445",
+  "title": "制造业中的物理AI",
+  "start": "2026-11-21T14:45:00+08:00",
+  "end": "2026-11-21T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "沈悦沁（Omdia (Informa Techtarget) 分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1445",
+  "title": "AI 的下一站：从模型竞赛到价值兑现——亚太市场的机会、泡沫与拐点",
+  "start": "2026-11-21T14:45:00+08:00",
+  "end": "2026-11-21T15:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "苏廉节（Omdia (Informa TechTarget) 人工智能首席分析师）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1445",
+  "title": "AI 如何驱动 Cloud MSP 转型",
+  "start": "2026-11-21T14:45:00+08:00",
+  "end": "2026-11-21T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "冯祯旺（新钛云服 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1455",
+  "title": "基因治疗的下一个十年：递送载体的系统工程与产业化路径",
+  "start": "2026-11-21T14:55:00+08:00",
+  "end": "2026-11-21T15:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "赵丕明（道济基因生物科技（苏州）有限公司 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1505",
+  "title": "机器人的“第二张订单”：比首秀更难的是规模化交付",
+  "start": "2026-11-21T15:05:00+08:00",
+  "end": "2026-11-21T15:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "郑梦雯（机器人之家 创始人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1510",
+  "title": "从备电保障到能源运营——AI数据中心储备一体化电源技术与应用",
+  "start": "2026-11-21T15:10:00+08:00",
+  "end": "2026-11-21T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "让备电守护算力，让储能创造价值",
+  "speakers": [
+   "朱华（万物富能（深圳）科技有限公司 首席技术官 CDCC 数据中⼼专家技术组 副主任委员）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1510",
+  "title": "绿色工厂数智转型：从一级能效到全站智控",
+  "start": "2026-11-21T15:10:00+08:00",
+  "end": "2026-11-21T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "程红星（萨震压缩机（上海）有限公司 创始人兼技术总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1515",
+  "title": "面向碳中和的未来能源：钠离子电池的技术价值与产业机遇",
+  "start": "2026-11-21T15:15:00+08:00",
+  "end": "2026-11-21T15:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "郭鑫（深圳晟钠新能源科技有限公司 首席科学家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1515",
+  "title": "当创新疗法时代来临：阿尔茨海默病早筛从技术突破到商业落地",
+  "start": "2026-11-21T15:15:00+08:00",
+  "end": "2026-11-21T15:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "严洁敏（宇测生物科技 CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1530",
+  "title": "从“能用”到“持续有用”：企业AI的成本、稳定性与流程实践",
+  "start": "2026-11-21T15:30:00+08:00",
+  "end": "2026-11-21T15:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "孙亮（Goldly AI 首席技术官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-startup-1530",
+  "title": "圆桌讨论：AI 全球化扩张",
+  "start": "2026-11-21T15:30:00+08:00",
+  "end": "2026-11-21T16:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "许栋（普华永道中国 交易税务服务合伙人）",
+   "戴诚（库卡机器人 创新中心负责人）",
+   "杜知恒（Cloudsway 联合首席执行官）",
+   "李润燮（弘晖基金 总监）",
+   "高宁（Linkloud 联合创始人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-life-1535",
+  "title": "圆桌讨论：从IND到I期：先进疗法的临床转化如何既快又稳",
+  "start": "2026-11-21T15:35:00+08:00",
+  "end": "2026-11-21T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "伏圣博（碧沃投资本 数据智能副总裁）",
+   "刘月光（纽伦捷生物 联合创始人兼首席科学官）",
+   "陈藤（生寰未来（上海）人工智能科技 联合创始人兼CEO）",
+   "严洁敏（宇测生物科技 CEO）",
+   "赵宇（源科技联合创始人 中科计算技术西部研究院研究员）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1535",
+  "title": "当AI开始‘吃电’，中国出海企业的下一张牌该怎么打？",
+  "start": "2026-11-21T15:35:00+08:00",
+  "end": "2026-11-21T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "吴先平（能源与科技领域资深管理者 前壳牌低碳能源合资与战略合作负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-industry-1535",
+  "title": "多模态与智能体协同的工业业务闭环实践",
+  "start": "2026-11-21T15:35:00+08:00",
+  "end": "2026-11-21T15:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "AI Agent"
+  ],
+  "description": "",
+  "speakers": [
+   "邓杰少（上海商汤智能科技有限公司 解决方案高级专家）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-mobility-1540",
+  "title": "不同产业周期下的能源股权投资",
+  "start": "2026-11-21T15:40:00+08:00",
+  "end": "2026-11-21T16:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "汪彬（朝希资本 合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-ai-1550",
+  "title": "小组讨论：AI + 具身智能：从虚拟对话到物理世界的任务执行",
+  "start": "2026-11-21T15:50:00+08:00",
+  "end": "2026-11-21T16:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "魏洪兴（北京航空航天大学具身智能机器人研究院院长 遨博（北京）智能科技有限公司董事长）",
+   "郑梦雯（机器人之家 创始人）",
+   "肖荣伟（上海易智博特智能技术有限公司 董事长）",
+   "商德明（湃迅半导体 中国区销售总裁）",
+   "张伟（清华大学 工业工程系长聘教授）",
+   "Alex CHI（SP Setia 首席信息与数字官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-infra-1600",
+  "title": "人工智能时代的算力底座：从“数字仓库”到“算力工厂”",
+  "start": "2026-11-21T16:00:00+08:00",
+  "end": "2026-11-21T16:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "杨波（龙宇数据集团安徽润迅数据总经理 16:20 -）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_2/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-0935",
+  "title": "致辞",
+  "start": "2026-11-22T09:35:00+08:00",
+  "end": "2026-11-22T09:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-0945",
+  "title": "零号湾全球创新创业集聚区——深化产教科创融合，赋能高水平科技自立自强",
+  "start": "2026-11-22T09:45:00+08:00",
+  "end": "2026-11-22T10:10:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1010",
+  "title": "深耕产业生态，共筑数智时代产教融合创新发展",
+  "start": "2026-11-22T10:10:00+08:00",
+  "end": "2026-11-22T10:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1015",
+  "title": "全球化创业：科技企业如何进入新市场、链接国际资源",
+  "start": "2026-11-22T10:15:00+08:00",
+  "end": "2026-11-22T10:35:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "Stephen PHILLIPS（世联视界咨询有限公司 创始人兼首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1015",
+  "title": "主席开场致辞",
+  "start": "2026-11-22T10:15:00+08:00",
+  "end": "2026-11-22T10:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "陈少雄（上海市生物医药行业协会 执行会长兼秘书长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1020",
+  "title": "主席开幕致辞",
+  "start": "2026-11-22T10:20:00+08:00",
+  "end": "2026-11-22T10:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "茅淳博（上海数世信息科技有限公司 联合创始人&CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1020",
+  "title": "具身智能的产业落地思考：从\"辅助\"到\"自主\"的务实路径",
+  "start": "2026-11-22T10:20:00+08:00",
+  "end": "2026-11-22T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "李祥明（浙江翼菲智能科技股份有限公司 事业部总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1020",
+  "title": "中国低空经济与中美欧先进空中交通(AAM)可持续发展",
+  "start": "2026-11-22T10:20:00+08:00",
+  "end": "2026-11-22T10:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "刘勇（德奥普（北京）科技有限公司 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1030",
+  "title": "量子计算离我们有多远？——国盾量子的应用实践与行业合作",
+  "start": "2026-11-22T10:30:00+08:00",
+  "end": "2026-11-22T10:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "刘恺（上海国盾量子信息技术有限公司 量子计算行业应用与生态建设解决方案负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1030",
+  "title": "创新药全球开发挑战与战略布局",
+  "start": "2026-11-22T10:30:00+08:00",
+  "end": "2026-11-22T10:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "杨彬（和黄医药 全球临床运营负责人兼高级副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1035",
+  "title": "从融资成功到经营成功：创业者必须跨越的关口",
+  "start": "2026-11-22T10:35:00+08:00",
+  "end": "2026-11-22T10:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "鬲江慧（上海赟汇股权投资管理有限公司 创始人&董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1035",
+  "title": "借力虹桥枢纽辐射势能，构建跨区域产教融合协同新格局",
+  "start": "2026-11-22T10:35:00+08:00",
+  "end": "2026-11-22T11:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1045",
+  "title": "手之所触，数据自成-基于灵巧操作的多源数据采集与模型赋能",
+  "start": "2026-11-22T10:45:00+08:00",
+  "end": "2026-11-22T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "吴淑意（强脑科技 战略发展部副总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1045",
+  "title": "解锁规模化BVLOS：合作式监视与DAA如何让低空场景从示范走向盈利",
+  "start": "2026-11-22T10:45:00+08:00",
+  "end": "2026-11-22T11:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "刘莹（安擎科技 创始人兼董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1055",
+  "title": "从50%看5%——如何从研发原点拥抱BD的下一代浪潮",
+  "start": "2026-11-22T10:55:00+08:00",
+  "end": "2026-11-22T11:20:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "谢暄晖（TVM Capital 管理合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1055",
+  "title": "从低空到星空:星链的空天地出海实践",
+  "start": "2026-11-22T10:55:00+08:00",
+  "end": "2026-11-22T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "王朝友（国际院士科技创新中心副主任 东朝集团董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1055",
+  "title": "量子计算何时迎来高光时刻？",
+  "start": "2026-11-22T10:55:00+08:00",
+  "end": "2026-11-22T11:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "潘松（契阔资本 董事长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1100",
+  "title": "做强虹桥东引擎，打造都市硅巷产教协同新生态",
+  "start": "2026-11-22T11:00:00+08:00",
+  "end": "2026-11-22T11:25:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1110",
+  "title": "小组讨论：中国低空经济企业出海欧美，中东与东盟——市场路径、政策环境与产业生态构建",
+  "start": "2026-11-22T11:10:00+08:00",
+  "end": "2026-11-22T12:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资",
+   "汽车出行"
+  ],
+  "description": "",
+  "speakers": [
+   "夷定（国际航空工作组 研究员）",
+   "刘莹（安擎科技 创始人兼董事长）",
+   "谢嘉（峰飞航空科技（昆山）有限公司 高级副总裁）",
+   "刘勇（德奥普（北京）科技有限公司 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1110",
+  "title": "从末端到技能：Real2Sim2Real 驱动的机器人操作能力演进",
+  "start": "2026-11-22T11:10:00+08:00",
+  "end": "2026-11-22T11:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "李俊成（苏州钧舵机器人具身智能研究院 执行院长）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1120",
+  "title": "圆桌讨论：硬科技商业化——如何跨越技术验证与规模交付",
+  "start": "2026-11-22T11:20:00+08:00",
+  "end": "2026-11-22T12:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "宰承峰（中欧科创集团 创始人兼首席执行官）",
+   "段帅君（芯方舟（上海）集成电路有限公司 首席执行官）",
+   "高天（远山半导体 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1120",
+  "title": "圆桌讨论：AI×出海：中国创新药的下一个五年",
+  "start": "2026-11-22T11:20:00+08:00",
+  "end": "2026-11-22T12:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "创业投资",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "陈少雄（上海市生物医药行业协会 执行会长兼秘书长）",
+   "王亚宁（瑞宁康生物医药创始人兼CEO 前美国FDA临床定量药理审评部部长）",
+   "阎水忠（再鼎医药 全球研发首席运营官）",
+   "胡柯（迈威生物 海外首席医学官CMO）",
+   "王鸿义（康希诺生物 副总裁、国际业务负责人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1120",
+  "title": "AI与量子协同促进新材料设计的可能路径",
+  "start": "2026-11-22T11:20:00+08:00",
+  "end": "2026-11-22T11:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI"
+  ],
+  "description": "",
+  "speakers": [
+   "胡俊杰（长三角一体化示范区(上海)洽道智量科技有限公司 创始人兼首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1125",
+  "title": "虹桥国际产教融合示范区建设方案介绍",
+  "start": "2026-11-22T11:25:00+08:00",
+  "end": "2026-11-22T11:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1135",
+  "title": "轮式人形在工业场景的应用和探索",
+  "start": "2026-11-22T11:35:00+08:00",
+  "end": "2026-11-22T11:55:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "蔡德胜（珞石（北京）机器人有限公司 具身智能创新中心总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1145",
+  "title": "量子科技产业化进展与技术经理人策略",
+  "start": "2026-11-22T11:45:00+08:00",
+  "end": "2026-11-22T12:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "杨文硕（国家技术转移人才培养基地（东部中心） 学术主任）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1155",
+  "title": "1. 产教融合校长联席会机制启动",
+  "start": "2026-11-22T11:55:00+08:00",
+  "end": "2026-11-22T12:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1300",
+  "title": "校长联席会议第一次会议",
+  "start": "2026-11-22T13:00:00+08:00",
+  "end": "2026-11-22T13:45:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1330",
+  "title": "首飞到常飞：60+城市的无人机物流应用进化",
+  "start": "2026-11-22T13:30:00+08:00",
+  "end": "2026-11-22T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "章磊（杭州迅蚁网络科技有限公司 创始人兼首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1330",
+  "title": "英国威尔士：AI、机器人与智能制造的创新发展平台",
+  "start": "2026-11-22T13:30:00+08:00",
+  "end": "2026-11-22T13:50:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "孙晴（英国威尔士政府上海办公室 首席代表）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1345",
+  "title": "政校企协同创新推介与对接会",
+  "start": "2026-11-22T13:45:00+08:00",
+  "end": "2026-11-22T15:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1355",
+  "title": "ESG 的量子跃迁：当可持续治理遇见“她算力”",
+  "start": "2026-11-22T13:55:00+08:00",
+  "end": "2026-11-22T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛",
+   "芯片算力"
+  ],
+  "description": "",
+  "speakers": [
+   "王琪（上海数世信息科技有限公司 创始人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1355",
+  "title": "智适应机器人创新探索",
+  "start": "2026-11-22T13:55:00+08:00",
+  "end": "2026-11-22T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "刘大鹏（遨博（北京）智能科技股份有限公司 总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1355",
+  "title": "AI 与数字化赋能注册全流程落地实践",
+  "start": "2026-11-22T13:55:00+08:00",
+  "end": "2026-11-22T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "AI",
+   "医疗健康"
+  ],
+  "description": "AI在注册卷宗整理、原始数据梳理、药理毒理资料优化、杂质资料合规校对等场景的落地应用；",
+  "speakers": [
+   "陈泽平（衍因科技 创始人兼CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1355",
+  "title": "全球科技创业生态新趋势：从技术创新到商业价值",
+  "start": "2026-11-22T13:55:00+08:00",
+  "end": "2026-11-22T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "徐欣（复星全球合伙人 复星创富管理合伙人、联席董事长、CEO）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1355",
+  "title": "载人eVTOL从技术验证到商业化运营的关键思考",
+  "start": "2026-11-22T13:55:00+08:00",
+  "end": "2026-11-22T14:15:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "蒋俊（上海时的科技有限公司 创始合伙人/首席市场官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1420",
+  "title": "韩国先进空中交通的发展路径：从2035愿景走向城市实施",
+  "start": "2026-11-22T14:20:00+08:00",
+  "end": "2026-11-22T14:40:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "夷定（国际航空工作组 研究员）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-life-1420",
+  "title": "圆桌讨论：中国创新药出海的生态协同",
+  "start": "2026-11-22T14:20:00+08:00",
+  "end": "2026-11-22T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "生命科学与健康主题舞台",
+  "tags": [
+   "生命科学与健康",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资",
+   "医疗健康"
+  ],
+  "description": "",
+  "speakers": [
+   "谢暄晖（TVM Capital 管理合伙人）",
+   "张艳（天境生物 副总裁）",
+   "陈汤寅（德勤 合伙人）",
+   "王立言（上海临床创新转化研究院有限公司 副总裁）",
+   "刘婷婷（上海市锦天城律师事务 所合伙人）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-infra-1420",
+  "title": "炉边对话: 长三角科技企业如何借助「上海产业＋香港国际金融中心」走向全球",
+  "start": "2026-11-22T14:20:00+08:00",
+  "end": "2026-11-22T14:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能基础设施主题舞台",
+  "tags": [
+   "智能基础设施",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "王琪（上海数世信息科技有限公司 创始人）",
+   "蔡子荣（香港名言商务集团 首席执行官）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-startup-1420",
+  "title": "圆桌讨论：跨境创新与创业生态——资本、产业与国际合作的协同路径",
+  "start": "2026-11-22T14:20:00+08:00",
+  "end": "2026-11-22T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "创业生态主题舞台",
+  "tags": [
+   "创业生态",
+   "虹桥国际科技周",
+   "论坛",
+   "创业投资"
+  ],
+  "description": "",
+  "speakers": [
+   "宰承峰（中欧科创集团 创始人兼首席执行官）",
+   "温馨（世联视界咨询有限公司 合伙人）",
+   "马俊杰（铂泉资本 董事长兼创始合伙人）",
+   "邹叔君（国家技术转移东部中心 总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-industry-1420",
+  "title": "圆桌讨论：柔性智造新机遇：协作与人形机器人的场景突破",
+  "start": "2026-11-22T14:20:00+08:00",
+  "end": "2026-11-22T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "智能工业主题舞台",
+  "tags": [
+   "智能工业",
+   "虹桥国际科技周",
+   "论坛",
+   "机器人"
+  ],
+  "description": "",
+  "speakers": [
+   "吴益宇（工控兄弟连创始人CEO 广东省工信厅专家）",
+   "陈毅东（深圳市兆威机电股份有限公司副总经理 深圳兆威灵巧手技术有限公司总经理）",
+   "丁鹏鹏（跨维（深圳）智能数字科技有限公司 汽车BU部总经理）",
+   "王岗（上海雷赛机器人科技有限公司 总经理）",
+   "张子超（浙江翼菲智能科技股份有限公司 董事 常务副总裁）",
+   "姜凤鹏（国投赢双机器人 事业部总经理）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-mobility-1445",
+  "title": "电动垂起，改变世界",
+  "start": "2026-11-22T14:45:00+08:00",
+  "end": "2026-11-22T15:05:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "未来出行与能源主题舞台",
+  "tags": [
+   "未来出行与能源",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [
+   "谢嘉（峰飞航空科技（昆山）有限公司 高级副总裁）"
+  ],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-ai-1515",
+  "title": "大会总结、闭幕",
+  "start": "2026-11-22T15:15:00+08:00",
+  "end": "2026-11-22T15:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "人工智能主题舞台",
+  "tags": [
+   "人工智能",
+   "虹桥国际科技周",
+   "论坛"
+  ],
+  "description": "",
+  "speakers": [],
+  "access": "论坛需「会议通行证」（Conference Pass）；普通观众通行证进不了论坛场次",
+  "url": "https://www.hongqiaotechweek.com/new_conference_agenda_3/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网议程（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-spark",
+  "title": "灵感闪聊 Spark Talk",
+  "start": "2026-11-20T10:00:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1A54",
+  "tags": [
+   "交流",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "自主发起或加入小规模主题讨论：发布话题、吸引同好，深度圆桌对话。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-founders",
+  "title": "她创方集 Founders Fest",
+  "start": "2026-11-20T10:00:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2B60",
+  "tags": [
+   "交流",
+   "创业投资",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "科技创业者与投资人的开放交流平台，联动女性企业家网络（WEN）。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-immersive",
+  "title": "AI 沉浸体验 Immersive Tech Arena",
+  "start": "2026-11-20T10:00:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2A39",
+  "tags": [
+   "AI",
+   "体验",
+   "艺术",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "AI 生成旋律、人机即兴合奏，以及 AI 辅助生成的画作、设计和交互装置。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-showcase",
+  "title": "创在上海 Innovation Showcase",
+  "start": "2026-11-20T10:00:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "展览",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "本地科技企业和创业公司的最新成果：智能硬件、软件解决方案。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1120-music",
+  "title": "音乐互动体验 Experience Music",
+  "start": "2026-11-20T10:00:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "AI",
+   "体验",
+   "音乐",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "看 AI 怎么改变音乐生产：AI 生成旋律演示、人机即兴合奏。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "hk26-1120-expo-am",
+  "title": "黑客松 AI+出海 赛道游园会（上午场）",
+  "start": "2026-11-20T10:30:00+08:00",
+  "end": "2026-11-20T12:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "出海",
+   "创业投资"
+  ],
+  "description": "围观 AI+出海 赛道参赛作品现场演示，观众打分选出下午路演项目。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1120-pitch",
+  "title": "黑客松 AI+出海 赛道路演 + 下午游园会",
+  "start": "2026-11-20T14:00:00+08:00",
+  "end": "2026-11-20T16:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "出海",
+   "创业投资"
+  ],
+  "description": "入围项目 4 分钟介绍 + 2 分钟问答；其余项目继续在展区展示。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1120-awards",
+  "title": "黑客松 AI+出海 赛道颁奖",
+  "start": "2026-11-20T16:30:00+08:00",
+  "end": "2026-11-20T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "出海",
+   "创业投资"
+  ],
+  "description": "公布一二三等奖和「游园会之星」。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "tw26-1121-spark",
+  "title": "灵感闪聊 Spark Talk",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1A54",
+  "tags": [
+   "交流",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "自主发起或加入小规模主题讨论：发布话题、吸引同好，深度圆桌对话。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-founders",
+  "title": "她创方集 Founders Fest",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2B60",
+  "tags": [
+   "交流",
+   "创业投资",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "科技创业者与投资人的开放交流平台，联动女性企业家网络（WEN）。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-immersive",
+  "title": "AI 沉浸体验 Immersive Tech Arena",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2A39",
+  "tags": [
+   "AI",
+   "体验",
+   "艺术",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "AI 生成旋律、人机即兴合奏，以及 AI 辅助生成的画作、设计和交互装置。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-showcase",
+  "title": "创在上海 Innovation Showcase",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "展览",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "本地科技企业和创业公司的最新成果：智能硬件、软件解决方案。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1121-music",
+  "title": "音乐互动体验 Experience Music",
+  "start": "2026-11-21T10:00:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "AI",
+   "体验",
+   "音乐",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "看 AI 怎么改变音乐生产：AI 生成旋律演示、人机即兴合奏。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "hk26-1121-expo-am",
+  "title": "黑客松 AI+Agent 赛道游园会（上午场）",
+  "start": "2026-11-21T10:30:00+08:00",
+  "end": "2026-11-21T12:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "AI Agent",
+   "智能体"
+  ],
+  "description": "围观 AI+Agent 赛道参赛作品现场演示，观众打分选出下午路演项目。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1121-pitch",
+  "title": "黑客松 AI+Agent 赛道路演 + 下午游园会",
+  "start": "2026-11-21T14:00:00+08:00",
+  "end": "2026-11-21T16:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "AI Agent",
+   "智能体"
+  ],
+  "description": "入围项目 4 分钟介绍 + 2 分钟问答；其余项目继续在展区展示。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1121-awards",
+  "title": "黑客松 AI+Agent 赛道颁奖",
+  "start": "2026-11-21T16:30:00+08:00",
+  "end": "2026-11-21T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "AI Agent",
+   "智能体"
+  ],
+  "description": "公布一二三等奖和「游园会之星」。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "tw26-1122-spark",
+  "title": "灵感闪聊 Spark Talk",
+  "start": "2026-11-22T10:00:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1A54",
+  "tags": [
+   "交流",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "自主发起或加入小规模主题讨论：发布话题、吸引同好，深度圆桌对话。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-founders",
+  "title": "她创方集 Founders Fest",
+  "start": "2026-11-22T10:00:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2B60",
+  "tags": [
+   "交流",
+   "创业投资",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "科技创业者与投资人的开放交流平台，联动女性企业家网络（WEN）。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-immersive",
+  "title": "AI 沉浸体验 Immersive Tech Arena",
+  "start": "2026-11-22T10:00:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆 2A39",
+  "tags": [
+   "AI",
+   "体验",
+   "艺术",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "AI 生成旋律、人机即兴合奏，以及 AI 辅助生成的画作、设计和交互装置。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-showcase",
+  "title": "创在上海 Innovation Showcase",
+  "start": "2026-11-22T10:00:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "展览",
+   "创业投资",
+   "AI",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "本地科技企业和创业公司的最新成果：智能硬件、软件解决方案。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "tw26-1122-music",
+  "title": "音乐互动体验 Experience Music",
+  "start": "2026-11-22T10:00:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "2.1 号馆",
+  "tags": [
+   "AI",
+   "体验",
+   "音乐",
+   "虹桥国际科技周",
+   "同期活动"
+  ],
+  "description": "看 AI 怎么改变音乐生产：AI 生成旋律演示、人机即兴合奏。（开放时间以现场为准）",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://www.hongqiaotechweek.com/events/",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "source": "虹桥国际科技周官网同期活动（2026-11-09 抓取）"
+ },
+ {
+  "id": "hk26-1122-expo-am",
+  "title": "黑客松 AI+硬件 赛道游园会（上午场）",
+  "start": "2026-11-22T10:30:00+08:00",
+  "end": "2026-11-22T12:30:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "机器人",
+   "硬件"
+  ],
+  "description": "围观 AI+硬件 赛道参赛作品现场演示，观众打分选出下午路演项目。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1122-pitch",
+  "title": "黑客松 AI+硬件 赛道路演 + 下午游园会",
+  "start": "2026-11-22T14:00:00+08:00",
+  "end": "2026-11-22T16:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "机器人",
+   "硬件"
+  ],
+  "description": "入围项目 4 分钟介绍 + 2 分钟问答；其余项目继续在展区展示。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ },
+ {
+  "id": "hk26-1122-awards",
+  "title": "黑客松 AI+硬件 赛道颁奖",
+  "start": "2026-11-22T16:30:00+08:00",
+  "end": "2026-11-22T17:00:00+08:00",
+  "city": "上海",
+  "venue": "国家会展中心（上海）",
+  "address": "上海市青浦区崧泽大道333号",
+  "location": "121.302183,31.189991",
+  "room": "1.1 号馆 1E11",
+  "access": "所有观众（需先在科技周官网登记参观，领观众通行证）",
+  "url": "https://scn11bez11y3.feishu.cn/wiki/JYO4wJr6biNJD1knicUcxk4vnfb",
+  "register_url": "https://www.hongqiaotechweek.com",
+  "tags": [
+   "黑客松",
+   "AI",
+   "开发者",
+   "虹桥国际科技周",
+   "机器人",
+   "硬件"
+  ],
+  "description": "公布一二三等奖和「游园会之星」。",
+  "source": "飞书《虹桥国际科技周黑客松参赛指南》"
+ }
+]
